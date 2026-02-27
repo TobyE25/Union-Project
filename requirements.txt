@@ -1,0 +1,21 @@
+# Core data / output
+pandas>=1.5
+openpyxl>=3.0
+python-docx>=0.8
+
+# PDF rendering (pick one — pymupdf is easier on Windows, no poppler needed)
+pymupdf>=1.23          # pip install pymupdf
+# pdf2image>=1.16      # uncomment if you prefer pdf2image (also needs poppler)
+
+# Tesseract-based pipeline (full_pipeline.py)
+pytesseract>=0.3
+Pillow>=9.0
+img2table>=1.3
+
+pdf2image>=1.16      # if using pdf2image, also needs poppler   
+poppler-utils
+
+
+
+# GenAI pipeline (genai_pipeline.py)
+openai>=1.0
