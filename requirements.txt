@@ -19,3 +19,8 @@ poppler-utils
 
 # GenAI pipeline (genai_pipeline.py)
 openai>=1.0
+tqdm>=4.0
+python-dotenv>=1.0
+
+# Streamlit web app (app.py)
+streamlit>=1.35

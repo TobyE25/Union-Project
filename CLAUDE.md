@@ -5,7 +5,7 @@
 Converts scanned union PDFs into structured data (CSV, XLSX, DOCX). Two parallel approaches exist:
 
 1. **Non-AI pipeline** (working) — Tesseract OCR + regex parsing
-2. **GenAI pipeline** (written, not yet tested) — Nebius AI vision LLM
+2. **GenAI pipeline** (in testing) — Nebius AI vision LLM
 
 ## Source Documents
 
@@ -55,7 +55,7 @@ python pipeline.py --ocr-dir ../ocr_output --out-dir ../outputs
 # Or single file: python pipeline.py --file ../ocr_output/SCAN0001_combined.txt
 ```
 
-### GenAI pipeline (Nebius AI — not yet tested)
+### GenAI pipeline (Nebius AI)
 ```bash
 # API key must be set (reads from .env or environment)
 export NEBIUS_API_KEY=your_key_here
