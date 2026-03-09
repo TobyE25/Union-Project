@@ -8,9 +8,9 @@ Sends each PDF page as an image to a vision LLM which simultaneously:
   • returns clean structured JSON
 
 Output per PDF:
-  outputs/<stem>/<stem>_tables.xlsx   — all extracted tables (one sheet per table)
-  outputs/<stem>/<stem>_text.docx     — narrative / free text
-  outputs/<stem>/<stem>_raw.txt       — raw LLM extractions (useful for debugging)
+  outputs/<stem>/<stem>_tables_ai_only.xlsx   — all extracted tables (one sheet per table)
+  outputs/<stem>/<stem>_text_ai_only.docx     — narrative / free text
+  outputs/<stem>/<stem>_raw_ai_only.txt       — raw LLM extractions (useful for debugging)
 
 Dependencies:
     pip install openai pymupdf Pillow pandas openpyxl python-docx
@@ -665,14 +665,14 @@ def process_pdf(pdf_path, client, model, dpi=150, workers=1, out_dir=None):
     raw_extractions = [f"=== Page {i} ===\n{raw_by_page[i]}" for i in range(1, n_pages + 1)]
 
     # ── raw debug output (.txt) ───────────────────────────────────────────────
-    raw_path = out_dir / f"{stem}_raw.txt"
+    raw_path = out_dir / f"{stem}_raw_ai_only.txt"
     raw_path.write_text("\n\n".join(raw_extractions), encoding="utf-8")
     print(f"\n  -> {raw_path.name}")
 
     # ── tables → Excel (.xlsx) ────────────────────────────────────────────────
     tables = tables_to_dfs(page_data_list)
     if tables:
-        xlsx_path = out_dir / f"{stem}_tables.xlsx"
+        xlsx_path = out_dir / f"{stem}_tables_ai_only.xlsx"
         save_xlsx(tables, xlsx_path)
         print(f"  -> {xlsx_path.name}  ({len(tables)} table sheet(s))")
     else:
@@ -685,7 +685,7 @@ def process_pdf(pdf_path, client, model, dpi=150, workers=1, out_dir=None):
     )
     if has_content:
         if HAS_DOCX:
-            docx_path = out_dir / f"{stem}_combined.docx"
+            docx_path = out_dir / f"{stem}_combined_ai_only.docx"
             save_combined_docx(page_data_list, docx_path)
             print(f"  -> {docx_path.name}")
         else:
