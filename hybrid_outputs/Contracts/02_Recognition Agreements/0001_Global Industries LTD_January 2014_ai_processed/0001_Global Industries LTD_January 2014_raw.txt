@@ -1,0 +1,242 @@
+=== Page 1 ===
+```json
+{
+  "page_type": "text",
+  "continued_from_previous_page": false,
+  "tables": [],
+  "text_blocks": [
+    "RECOGNITION AGREEMENT",
+    "AN AGREEMENT was made on 01/01/2014 between GLOBAL INDUSTRIES LIMITED",
+    "a company situated and having its registered Office at Plot No: 3083 & 4303, NAKAMBALA ROAD, NDOLA and duly incorporated under the Companies Act CAP 388 of the Laws of Zambia (Herein called the Company) of one part, and the NATIONAL UNION OF COMMERCIAL AND INDUSTRIAL WORKERS, whose registered offices are situated at Plot No. 25B Paseli Road, Northmead Lusaka (hereinafter called the Union) of the other part.",
+    "PREAMBLE",
+    "The Company is engaged in the business of MANUFACTURING EDIBLE OIL/SOAP. The Union acknowledges the right and responsibility of the Company to arrange its affairs and to plan, organise, conduct and manage its business and resources with full regard to its legal obligation and terms contained in this agreement.",
+    "1.0 INTERPRETATION",
+    "1.1. \"RECOGNITION\" - The Company recognizes the National Union of Commercial and Industrial Workers (NUCIW) as the representative of and bargaining agent for unionised employees in the bargaining unit represented by the Union so recognised for the purpose of regulating the relationship between the employees and the employers.",
+    "1.2. \"ELIGIBLE EMPLOYEE\" means a unionisable employee other than a member of the management of the Company.",
+    "1.3. \"EMPLOYEE\" means any person who has signed a contract of employment with the Company.",
+    "1.4. \"BARGAINING UNIT\" means the Management of the Company and the Union representing employees in such company where Collective Bargaining is at the level of a Company other than an industry.",
+    "1.5. \"MANAGEMENT\" means the combination of representatives of the Company entrusted with specific supervisory and managerial functions of a section and of any department of the Company.",
+    "1.6. \"UNION BRANCH\" means the combination of elected works committee and shop stewards in possession of credentials mentioned under the sub clause 5.2 of the Recognition Agreement.",
+    "1.7. \"COMPANY\" shall refer to GLOBAL INDUSTRIES LIMITED",
+    "1.8. \"INDUSTRIAL ACTION\" shall refer to lockouts or strike as defined by the ACT.",
+    "1.9. \"ACT\" shall refer to the industrial and Labour Relations Act 269 of the Laws of Zambia as amended from time to time.",
+    "1.10. \"SHOP STEWARD\" shall refer to an employee of the Company being a member of the union in good standing, duly elected by the union members and accredited by the Company as such in terms of this Agreement and shall exclude those members of the Management referred to in the definition of Bargaining Unit.",
+    "1.11. \"UNION OFFICIAL\" shall mean a full time employee of the Union who is empowered to represent the Union in any dealings with the Company."
+  ]
+}
+```
+
+=== Page 2 ===
+```json
+{
+  "page_type": "text",
+  "continued_from_previous_page": false,
+  "tables": [],
+  "text_blocks": [
+    "2.0 OBJECTIVES",
+    "The Company expects its employees to manifest loyalty, obedience, faith, honest and devotion to maintain a high standard of efficient, productivity and hard work. The Company in turn is concerned with the well being and social security of all employees. Both the Company and the Union have mutual obligations, which may be summarized as follows:",
+    "2.1 Determination of an equitable pay structure to avoid the loss of time through industrial disputes.",
+    "2.2 Improvement in morale and industrial relations",
+    "2.3 Increase in work out-put performance",
+    "2.4 Reduction in labour turnover in particular by combating indiscipline, idleness and absenteeism",
+    "2.5 The parties are committed to ensure that no dishonest acts take place in the Company",
+    "2.6 The parties are committed to combat shrinkage and are concerned with the productivity and profitability for the well being of both parties.",
+    "The party commit themselves to abide by all agreed procedures set out in this agreement in a spirit of respect and mutual understanding and shall use their endeavours to ensure that this Agreement is fully understood by all concerned.",
+    "Both parties recognize the concepts of freedom of association and consequently the Company agrees that no employee shall be prejudiced in his employment with the Company in any way by virtue of his membership of the union or legitimate activities on behalf of the union.",
+    "RECOGNITION OF THE UNION",
+    "It is hereby agreed that the recognition of the Union by the company has no fixed duration. However, either party shall be entitled to ask for negotiations with the view to vary the terms of recognition which have been established as follows:",
+    "3.0 DEMARCATION",
+    "3.1 An employee shall cease to be an eligible employee and become a member of Management if the employee:",
+    "3.1.1. Is empowered to make management decisions",
+    "3.1.2. Is entrusted with Human Resources Management and industrial relations functions of the Company.",
+    "3.1.3 Reports directly to the Chief Executive (as per IRL Act of 1993 section 4 (a)-(c)",
+    "3.1.4 When s/he is entrusted with specific supervisory and/or managerial functions of a section, department or division.",
+    "3.1.5 is appointed to a secretarial position directly under the Chief Executive Officer, head of department or division of the company.",
+    "4.0 MEMBERSHIP",
+    "a. All eligible employees as defined above shall be eligible for membership of the Union",
+    "b. Employees either on contract or permanent other than a member of Management are eligible to become members of the Union."
+  ]
+}
+```
+
+=== Page 3 ===
+```json
+{
+  "page_type": "text",
+  "continued_from_previous_page": false,
+  "tables": [],
+  "text_blocks": [
+    "5.0 ELECTION OF THE SHOP STEWARDS",
+    "5.1 Only employees who have been continuously on the pay roll of the company for six months prior to the date of elections shall be eligible for nomination for elections. This clause will be effective for the first elections only, for subsequent elections the period shall be one (1) year.",
+    "5.2 Members seeking nominations must be in compliance with the union rules.",
+    "5.3 Elections will be held once in every two years during the first working week of the month of January.",
+    "5.4 Five weeks before the election any employee who is qualified, subject to clause 5.1 may be nominated for elections by at least two (2) members of his/her department. Nominations shall be made to the company in writing.",
+    "5.5 The company will be represented by nine (9) union branch officials.",
+    "5.6 The elections shall be by secret ballot.",
+    "5.7 Management in consultation with the union may object to nominations of a particular prospective shop steward with a view of withdrawing his/her candidature.",
+    "5.8 The union shall within three (3) working days from the date of elections notify the company of the results and details of the elected shop stewards and their credentials in the following format;",
+    "Mr/Ms............................................was elected as a Shop Steward for the...................................................",
+    "for the period.............................................to.................................................................",
+    "If he/she ceases to be an employee of the company or a member of the union or is transferred to another work station outside of the company, a by-election may be held.",
+    "5.9 The shop steward accepts the duties in respect of the employee in his/her department which are laid down within the procedures agreed between the company and the Union.",
+    "5.10 The shop steward agrees to abide by all existing and future agreements, of which he/she will be given copies, between the Union and the Company, and will take all necessary steps to uphold these agreements.",
+    "5.11 The shop steward will not leave his/her department to carry out duties without a written permission of his/her departmental head, which will not be unreasonably withheld; but will be at the absolute discretion of the departmental head and be dependent upon the work load at the time of such request to the departmental head.",
+    "5.12 The shop steward may not act outside the Department from which she/he is elected unless permission has first been obtained from Management."
+  ]
+}
+```
+
+=== Page 4 ===
+```json
+{
+  "page_type": "text",
+  "continued_from_previous_page": false,
+  "tables": [],
+  "text_blocks": [
+    "5.13 The Shop steward shall be assured of the maintenance of their normal earnings for the time\nspent carrying out his/her duties as shop steward within the terms of this Agreement.",
+    "5.14 Action taken by the shop steward in good faith in the pursuit of his/her union duties shall in no\nway affect his/her employment with the Company, unless if such action is illegal and negligent, and\ncontravenes the Collective Bargaining Agreement and the Conditions of Employment of the\nCompany.",
+    "Signed on behalf of the Union: .........................................................",
+    "Signed on behalf of the Shop Steward:...................................................",
+    "LETTER ACKNOWLEDGING THE ELECTION OF NEWLY APPOINTED SHOP STEWARD",
+    "Dear....................................................................................",
+    "The Company has been advised that you were elected as a Shop steward for the\n.............................................. Department on.............................................for a period of.............................................",
+    "A Shop steward's job is an important one and this letter is written with the objective of helping you\ndischarge as appropriate your responsibilities as a shop steward. With this letter is enclosed a copy\nof the Recognition Agreement between the Union and the Company for your information. If you\nshould have any doubt about the interpretation of the Agreement on any aspect of its provisions\nplease feel free to consult Management.",
+    "You are expected, both by the company and the union to see that the laid-down regulations are\ncarried out correctly, and by example see that the members you represent also adhere to the\nAgreement.",
+    "The Agreement stipulates that you should not leave your work station or your work place without\npermission from your supervisor and that you must only act on behalf of the department for which\nyou have been elected.",
+    "The Agreement states that you will not lose your normal earnings for time spent on Union business,\nand that such business should be carried out at an appropriate time (outside working hours of a time\nwithin working hours for which consent has been given by the Company or the department\nmanager).",
+    "6. SHOP STEWARD CREDENTIALS",
+    "The Union shall notify the company in writing within seven (7) days of the election having\ntaken place, and the names of shop steward so elected."
+  ]
+}
+```
+
+=== Page 5 ===
+```json
+{
+  "page_type": "text",
+  "continued_from_previous_page": false,
+  "tables": [],
+  "text_blocks": [
+    "7.0 TRAINING OF SHOP STEWARD",
+    "The shop steward shall be granted leave each year for the purpose of attending union courses, seminars or conferences subject to the following:",
+    "Such may not be taken during the company’s busy periods. The union will liaise with Management on the number of shop stewards involved and the appropriateness of the course/training.",
+    "8.0 DUTIES OF THE SHOP STEWARDS",
+    "(a) Establish and maintain good relations between the Employees and the Employer as far as possible.",
+    "(b) To maintain order, discipline and harmony amongst the members in the Company,",
+    "(c) To settle disputes between the Employees and the Company by conciliatory methods provided that the shop stewards are not authorised to conclude Collective Agreements binding the union to call any industrial action involving the employees.",
+    "(d) To report regularly to the branch executive committee any disputes or grievances of their members.",
+    "(e) To ensure that Collective Agreements and other industrial legislation are observed by union members and the Employer.",
+    "(f) To consult with management of the company on all matters affecting the interests of members.",
+    "(g) To report the interest of their members at all union meetings and report back to the members.",
+    "9.0 TERMINATION",
+    "A member of the Union may resign from the Union by giving three (3) months notice in writing to the Regional Secretary, or in the event of there being no Regional Secretary to the General Secretary provided that no resignation shall take effect until all monies due to the union by the member concerned have been paid and provided further that no resignation induced by any employer in Breach of section 22 sub section 1 (a) and 1(b) of the industrial and Labour Relations Act of the Laws of Zambia(as amended by Act No. 30 Of 1997), shall have any validity.",
+    "10.0 AMENDING, REPLACING OR TERMINATING THE AGREEMENT",
+    "This agreement shall remain in full force and effect unless,",
+    "10.1 It is replaced by a new agreement negotiated between the Company and the Union",
+    "10.2 It is amended in part following negotiations between the employer and the trade union.",
+    "10.3 It is terminated summarily by the Company in the event of the certificate of registration of the Union being cancelled as provided for in the Industrial and Labour Relations Act.",
+    "10.4 By either party giving two months notice in writing of the intention to terminate this Agreement where the parties shall meet to discuss the reasons for the intention to terminate the"
+  ]
+}
+```
+
+=== Page 6 ===
+```json
+{
+  "page_type": "text",
+  "continued_from_previous_page": false,
+  "tables": [],
+  "text_blocks": [
+    "agreement and depending on the outcome of the meeting, the party intending to terminate the Agreement may proceed with the termination after the period of notice has expired and the aggrieved party shall seek settlement in accordance with the Industrial and Labour Relations Act CAP 269.",
+    "11.0 RESPONSIBILITIES OF THE UNION BRANCH",
+    "The company shall recognise the union branch as responsible for:-",
+    "11.1 Ensuring the full implementation of the provisions of the Collective Agreement",
+    "11.2 Representing eligible employees who have individual or collective grievances at the appropriate stage.",
+    "11.3 Discussing with management on a consultative basis about welfare matters.",
+    "11.4 The Union Branch and National Union of Commercial and Industrial Workers national officials will be recognized by the Company as the proper body to negotiate with Management on substantive issues as and when required to do so.",
+    "11.5 To deal with disputes between members and the employer and to settle disputes by conciliation methods.",
+    "11.6 To suspend any shop steward for contravening rules of the Branch Executive Committee.",
+    "12.0 CHECK OFF",
+    "The company, subject to any order that may be made by the Minister under the provision of section 22 of the Industrial and Labour Relations Act 269, agrees to collect monthly membership subscription of 2% of the basic salary from each registered unionised member of the company who is eligible in view of this agreement to be represented by the Union, and who shall have been requested by the union and who in turn shall have requested the company in writing on a union stop order form so to collect such amounts as authorised on condition that:",
+    "12.1 75% of the total collection shall be forwarded to the Head Office of National Union of Commercial and Industrial Workers and 25% to Zambia Congress of Trade Unions (ZCTU).",
+    "Remittance of the above amounts mentioned in sub-clause 12.1 of this agreement shall be forwarded by crossed cheque marked 'account payee only' not later than fourteen (14) days after making deductions for the month to which they relate.",
+    "13.0 MEETINGS",
+    "13.1 The company agrees to meet officials of the Union Branch during working hours, on company premises from time to time in order to discuss matters concerning workers welfares provided prior notification is made on appointment.",
+    "13.2 A written agenda shall be presented to either party prior to the meeting.",
+    "13.3 Minutes of these meeting shall be recorded and distributed within five working days from the date of any meeting."
+  ]
+}
+```
+
+=== Page 7 ===
+```json
+{
+  "page_type": "text",
+  "continued_from_previous_page": false,
+  "tables": [],
+  "text_blocks": [
+    "13.4 A meeting between Shop stewards and Union members shall take place as and\nwhen need arises. The union shall notify Management in advance.",
+    "14.0 GRIEVANCE PROCEDURE",
+    "The parties agree to follow the grievance procedure contained in the Appendix C to this\nagreement in order to resolve grievances at the earliest stage possible.",
+    "15.0 DISCIPLINARY PROCEDURE",
+    "The parties agree to follow the Disciplinary Procedure contained in Annexure A and B to this\nagreement in order to resolve contravention of the company rules at the earliest stage possible.",
+    "16.0 RETRECHMENT PROCEDURE",
+    "Any proposed retrenchments by the company shall be dealt with in accordance with the terms of\nthe retrenchment procedure agreed by the Union and with Government statues (See Annexure\nD).",
+    "17.0 PARTIES IN THE NEGOTIATIONS",
+    "The company shall undertake negotiations under the Agreement only with the Union\nRepresentatives, comprising two officials from the union and four (4) Shop stewards.",
+    "Either party must give a Calendar month's notice setting out its claims and demands/proposals\nto the other party within 14 days from such notice. Each party shall appoint up to six (6) of its\nofficials, to represent it on the negotiations committee. The demands/proposals shall be\nexchanged by the end of .......................................................in each year and the parties will set aside time\nfor negotiations within three months before the expiry date of the Collective Agreement or\nContract.",
+    "17.1 Negotiations Procedure and Agreement Reached",
+    "If the negotiations fail within reasonable time to reach an agreement after a series of\nmeetings, the aggrieved party shall inform the Labour Office in writing of its demands after the\ndispute settlement procedure has been exhausted. From this stage, the matters shall be\nprocessed in accordance with the Industrial Relations Act CAP 269 of the Laws of Zambia.",
+    "17.2 Disputes settlement Procedure",
+    "A collective dispute shall exist when there is a dispute between an employer or an\norganisation representing employers on the one hand, relating to terms and conditions of,\nor affecting the employment of the employees and the other party to the dispute has presented in\nwriting to the other party all its claims or demands and whereby;",
+    "a. The other party has within fourteen days from the date of receipt of the claims or\ndemands failed to answer the claims or demands or;",
+    "b. The other party has failed to formally reject the claims and has made no counter offer\nor;"
+  ]
+}
+```
+
+=== Page 8 ===
+```json
+{
+  "page_type": "text",
+  "continued_from_previous_page": true,
+  "tables": [],
+  "text_blocks": [
+    "c. Both parties to the dispute have held at least one meeting with the view to negotiating a settlement of the dispute, but have failed to reach settlement on all or some of the matters on issues between them.",
+    "Should the parties fail to resolve the dispute in the meeting or meetings envisaged in section 75 sub clause C, the parties may by mutual agreement refer the dispute to either voluntary mediation or voluntary arbitration.",
+    "17.3 Rights to discipline Employees of Members of the Union",
+    "The union reserves the right to discipline its members.",
+    "18.0 PUBLICITY",
+    "Nothing out of the negotiating committee's discussions shall be communicated to employees and the public without prior agreement between the two parties. It is hereby confirmed that apart from the Managing Director/General Manager of the company, only the General Secretary of the union shall issue statements to the press on any matter in such a manner as to implicate the other party in any way. Therefore no employee shall issue statements.",
+    "19.0 STRIKES AND LOCKOUTS",
+    "Both parties re-affirm fundamental belief in dialogue, discussion and negotiation as the preferred method of conducting industrial relations.",
+    "19.1 The Company and the Union agreed both separately and jointly that they will not countenance or support a lock-out or strike until the procedure set out in clause 78 of the Industrial and Labour Relations Act Cap 269 has been complied with.",
+    "19.2 The company and union further agree not to take part in a lock-out or strike regarding a collective dispute in which conciliation is in progress or which has been referred to the Industrial Relations Court for decision."
+  ]
+}
+```
+
+=== Page 9 ===
+```json
+{
+  "page_type": "text",
+  "continued_from_previous_page": false,
+  "tables": [],
+  "text_blocks": [
+    "IN WITNESS WHEREOF THE PARTIES SET THEIR HAND SEALS AT",
+    "GLOBAL INDUSTRIES OFFICE NDOLA ON THE 1st JANUARY 2014",
+    "FOR AND ON BEHALF",
+    "OF",
+    "GENERAL MANAGER",
+    "FOR AND ON BEHALF OF NATIONAL UNION",
+    "OF COMMERCIAL AND INDUSTRIAL WORKERS",
+    "GENERAL SECRETARY",
+    "IN THE PRESENCE OF",
+    "HUMAN RESOURCES MANAGER",
+    "JAMES KABWE",
+    "IN THE PRESENCE OF",
+    "REGIONAL SECRETARY",
+    "WITNESS STEPHEN MWENYA"
+  ]
+}
+```

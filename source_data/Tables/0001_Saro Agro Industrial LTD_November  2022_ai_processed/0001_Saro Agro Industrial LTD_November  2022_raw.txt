@@ -1,0 +1,287 @@
+=== Page 1 ===
+{
+  "page_type": "table",
+  "continued_from_previous_page": false,
+  "tables": [
+    {
+      "title": "D7001 Union Contribution (NTUCW)",
+      "headers": ["EMPLOYEE", "DEPT", "MONTHLY-AMT", "QY", "YTD-AMT", "CURRENT AMTS", "OUTSTANDING", "PREVIOUS AMTS", "AMT INSTL", "CURRENCY"],
+      "rows": [
+        ["ACC11 CHISINGA CHIPAW", "ACCTS", "201.32", "", "", "1.00", "0.00", "0.00", "1893.92", "0.00", "0.00", "ZMW"],
+        ["ACC14 KABUNGO PRISCA A", "ACCTS", "201.32", "", "", "2.09524", "0.00", "0.00", "1696.22", "0.00", "0.00", "ZMW"],
+        ["ACC16 MWENYA THEOPHI WS", "ACCTS", "201.32", "", "", "1.87653", "0.00", "0.00", "1893.92", "0.00", "0.00", "ZMW"],
+        ["ACC21 KABANGAMUKA K A", "ACCTS", "159.28", "", "", "2.09524", "0.00", "0.00", "1498.40", "0.00", "0.00", "ZMW"],
+        ["ADD17 SAMPA POSTAY", "ACCTS", "0.00", "", "", "1.65768", "0.00", "0.00", "1498.40", "0.00", "0.00", "ZMW"],
+        ["ADD2 KASVEKA HOSEA", "ST", "37.26", "", "", "333.76", "0.00", "0.00", "333.76", "0.00", "0.00", "ZMW"],
+        ["BALD02 LINGU SIMON", "PRDCTN", "46.63", "", "", "387.78", "0.00", "0.00", "350.52", "0.00", "0.00", "ZMW"],
+        ["BALD08 WAKULUME NA", "PRDCTN", "46.63", "", "", "485.33", "0.00", "0.00", "350.52", "0.00", "0.00", "ZMW"],
+        ["BALD25 KASALU EVA", "PRDCTN", "89.72", "", "", "485.33", "0.00", "0.00", "438.70", "0.00", "0.00", "ZMW"],
+        ["BALD29 SMASKUSI SA", "PRDCTN", "36.55", "", "", "485.33", "0.00", "0.00", "438.70", "0.00", "0.00", "ZMW"],
+        ["BALD37 CHILE BENARD", "PRDCTN", "0.00", "", "", "380.45", "0.00", "0.00", "844.08", "0.00", "0.00", "ZMW"],
+        ["BALD38 CHILUKA THO", "PRDCTN", "166.15", "", "", "1.00", "0.00", "0.00", "343.90", "0.00", "0.00", "ZMW"],
+        ["BALD43 LYANDE PETER", "PRDCTN", "29.78", "", "", "1.72925", "0.00", "0.00", "280.12", "0.00", "0.00", "ZMW"],
+        ["CH02 MUSUNGA BEST", "SLS", "166.92", "", "", "309.90", "0.00", "0.00", "1463.10", "0.00", "0.00", "ZMW"],
+        ["DM03 MAAMBO DANNY", "ST", "44.17", "", "", "1.73724", "0.00", "0.00", "280.12", "0.00", "0.00", "ZMW"],
+        ["DM04 MUNGA JOHN", "ST", "0.00", "", "", "459.71", "0.00", "0.00", "1570.32", "0.00", "0.00", "ZMW"],
+        ["DM13 SINYUNZA WESLEY", "WS", "59.94", "", "", "304.80", "0.00", "0.00", "415.54", "0.00", "0.00", "ZMW"],
+        ["DM15 FUMBESHI JAMES", "09", "0.00", "", "", "623.82", "0.00", "0.00", "304.80", "0.00", "0.00", "ZMW"],
+        ["GEN004 MAANE STEVE", "MRKTNG", "169.79", "", "", "471.44", "0.00", "0.00", "563.88", "0.00", "0.00", "ZMW"],
+        ["GEN023 NGAMBISAAC", "WS", "69.32", "", "", "1.76705", "0.00", "0.00", "471.44", "0.00", "0.00", "ZMW"],
+        ["GEN030 MWANZA SAM", "GEN", "129.88", "", "", "721.40", "0.00", "0.00", "1597.26", "0.00", "0.00", "ZMW"],
+        ["GEN037 DAKA AARON", "GEN", "49.28", "", "", "1.35172", "0.00", "0.00", "652.08", "0.00", "0.00", "ZMW"],
+        ["GEN041 SILOMBWE EMMA GEN", "", "0.00", "", "", "512.88", "0.00", "0.00", "1321.84", "0.00", "0.00", "ZMW"],
+        ["GEN042 NYIRENDA ALFRE WS", "", "0.00", "", "", "401.52", "0.00", "0.00", "463.60", "0.00", "0.00", "ZMW"],
+        ["GEN049 BANDA MATAMBU WS", "", "68.38", "", "", "711.70", "0.00", "0.00", "401.52", "0.00", "0.00", "ZMW"],
+        ["GEN052 LUNGUDAVID", "PUAP", "49.26", "", "", "512.66", "0.00", "0.00", "401.52", "0.00", "0.00", "ZMW"],
+        ["IT002 CHAMA MIKE", "ACCTS", "159.28", "", "", "1.65768", "0.00", "0.00", "643.32", "0.00", "0.00", "ZMW"],
+        ["IT003 LENGWE BELINDA", "ACCTS", "165.19", "", "", "1.61925", "0.00", "0.00", "463.40", "0.00", "0.00", "ZMW"],
+        ["MS017 MULOWA LYDIA ST", "", "110.16", "", "", "1.14648", "0.00", "0.00", "1498.40", "0.00", "0.00", "ZMW"],
+        ["MS018 SIWAMBA FREED", "ST", "54.19", "", "", "1.00", "0.00", "0.00", "1554.06", "0.00", "0.00", "ZMW"],
+        ["MS030 KATIBA SHADRECK ST", "", "35.02", "", "", "1.00", "0.00", "0.00", "1036.32", "0.00", "0.00", "ZMW"],
+        ["MS031 SFALO MIYOBA ST", "", "35.02", "", "", "1.00", "0.00", "0.00", "509.74", "0.00", "0.00", "ZMW"],
+        ["", "", "", "", "", "364.50", "0.00", "0.00", "329.48", "0.00", "0.00", "ZMW"]
+      ]
+    }
+  ],
+  "text_blocks": [
+    "DATE PRINTED: 01/12/2022",
+    "SARO AGRO INDUSTRIAL LTD",
+    "DEDUCTIONS BY EMP ID",
+    "MONTH ENDING: November 2022",
+    "CLASS: Saro Agro Payroll",
+    "PAGE 1"
+  ]
+}
+
+=== Page 2 ===
+{
+  "page_type": "table",
+  "continued_from_previous_page": true,
+  "tables": [
+    {
+      "title": null,
+      "headers": [
+        "EMPLOYEE ID",
+        "NAME",
+        "DEPT",
+        "BASIC PAY",
+        "HRS WORKED",
+        "GROSS PAY",
+        "DEDUCTIONS",
+        "NET PAY",
+        "ZMW"
+      ],
+      "rows": [
+        ["MS034", "MBANACELE RUTH ST", "", "59.25", "1.00", "616.63", "0.00", "0.00", "0.00"],
+        ["MS063", "NKWENGELE PROG ST", "", "54.18", "1.00", "563.90", "0.00", "0.00", "0.00"],
+        ["MS068", "SAVUTA NOAH", "ACCTS", "54.20", "1.00", "564.12", "0.00", "0.00", "0.00"],
+        ["MS070", "MUMA GIVEN", "ST", "49.26", "1.00", "512.66", "0.00", "0.00", "0.00"],
+        ["MS077", "MUNGA JOHN INR", "ST", "31.03", "1.00", "31.03", "0.00", "0.00", "0.00"],
+        ["MS081", "TEMBO EUGENE", "ST", "41.54", "1.00", "41.54", "0.00", "0.00", "0.00"],
+        ["MS093", "LUHANGA DANI", "ST", "79.42", "1.00", "826.58", "0.00", "0.00", "0.00"],
+        ["MS097", "MIYANDA DARI", "ST", "36.53", "1.00", "380.15", "0.00", "0.00", "0.00"],
+        ["MW007", "MATAYA EMAN ST", "", "29.78", "1.00", "309.90", "0.00", "0.00", "0.00"],
+        ["MW010", "ZULU ELIAM", "ST", "36.55", "1.00", "390.45", "0.00", "0.00", "0.00"],
+        ["P007", "TEMBO JOSEPH", "PUMP", "79.42", "1.00", "823.58", "0.00", "0.00", "0.00"],
+        ["P008", "BANDA AUSTIN", "ACCTS", "41.57", "1.00", "424.63", "0.00", "0.00", "0.00"],
+        ["P044", "SICHIVULA ALEX", "PUMP", "64.70", "1.00", "673.30", "0.00", "0.00", "0.00"],
+        ["P048", "SHINDALE SAM", "PUMP", "79.83", "1.00", "830.85", "0.00", "0.00", "0.00"],
+        ["P052", "MIYANDA ISAAC", "PUMP", "49.28", "1.00", "512.88", "0.00", "0.00", "0.00"],
+        ["P055", "ZULU DONALD", "PUMP", "0.00", "1.00", "308.00", "0.00", "0.00", "0.00"],
+        ["P061", "BUPF KABASO", "PUMP", "127.75", "1.00", "1329.57", "0.00", "0.00", "0.00"],
+        ["P065", "BULLAYA WILLIAM", "PUMP", "210.00", "1.00", "1356.16", "0.00", "0.00", "0.00"],
+        ["P069", "TEMBO SAULI", "PUMP", "49.26", "1.00", "512.66", "0.00", "0.00", "0.00"],
+        ["P070", "PHIRI JOSEPH", "PUMP", "77.92", "1.00", "810.96", "0.00", "0.00", "0.00"],
+        ["P082", "MASONDE DARUS M PROJ", "", "210.00", "1.00", "1864.80", "0.00", "0.00", "0.00"],
+        ["S005", "NONOMBO SAKATAYA", "SLS", "77.92", "1.00", "810.96", "0.00", "0.00", "0.00"],
+        ["SC003", "MULENA CHARLES ST", "", "92.04", "1.00", "957.88", "0.00", "0.00", "0.00"],
+        ["SEC10", "TEMBO NEPHAT", "WS", "31.49", "1.00", "327.67", "0.00", "0.00", "0.00"],
+        ["SS02", "CHISANGA ALEXAND SW", "", "106.59", "1.00", "1109.29", "0.00", "0.00", "0.00"],
+        ["TR002", "KAONGA TENSON", "MKTING", "180.30", "1.00", "1876.42", "0.00", "0.00", "0.00"],
+        ["TR011", "SIMBEYA MAYBIN", "MKTING", "107.16", "1.00", "1115.24", "0.00", "0.00", "0.00"],
+        ["TR012", "MALITI JOE KATONE", "MKTING", "180.30", "1.00", "1876.42", "0.00", "0.00", "0.00"],
+        ["TR016", "HIKOOPA ACKINS", "MKTING", "51.03", "1.00", "531.09", "0.00", "0.00", "0.00"],
+        ["TR017", "KANYANGA FRANK", "MKTING", "45.78", "1.00", "476.46", "0.00", "0.00", "0.00"],
+        ["TR021", "ZOMBA DAVIES", "MKTING", "127.75", "1.00", "1329.57", "0.00", "0.00", "0.00"],
+        ["TR024", "PHIRI DAVID", "MKTING", "85.71", "1.00", "892.01", "0.00", "0.00", "0.00"],
+        ["TR025", "LIBINDA ANDREW", "MKTING", "45.78", "1.00", "476.46", "0.00", "0.00", "0.00"],
+        ["TR026", "MUTIZE ACKIM", "MKTING", "29.78", "1.00", "309.90", "0.00", "0.00", "0.00"],
+        ["TR035", "ZULU LIKE", "MKTING", "74.37", "1.00", "773.99", "0.00", "0.00", "0.00"],
+        ["TR037", "NOORVU FRANK", "MKTING", "68.12", "1.00", "709.00", "0.00", "0.00", "0.00"],
+        ["TR040", "CHAAMBA BARRO", "MKTING", "64.70", "1.00", "673.30", "0.00", "0.00", "0.00"],
+        ["TR042", "MWITWA RUSSEL", "01", "46.52", "1.00", "484.20", "0.00", "0.00", "0.00"],
+        ["W002", "NYAMBE MAYAMB", "WS", "64.70", "1.00", "673.30", "0.00", "0.00", "0.00"],
+        ["W003", "HAMWINGA STACKY WS", "", "39.05", "1.00", "399.05", "0.00", "0.00", "0.00"]
+      ]
+    }
+  ],
+  "text_blocks": []
+}
+
+=== Page 3 ===
+{
+  "page_type": "table",
+  "continued_from_previous_page": true,
+  "tables": [
+    {
+      "title": null,
+      "headers": [],
+      "rows": [
+        ["W004", "CHIRWA CHARLES", "WS", "66.46", "", "1.00", "", "691.70", "", "0.00", "0.00", "625.24", "", "0.00", "0.00", "ZMW"],
+        ["W005", "NGANDU PAUL", "WS", "85.71", "", "1.00", "", "892.01", "", "0.00", "0.00", "806.30", "", "0.00", "0.00", "ZMW"],
+        ["W006", "NAMBAYO CHRISTIE", "WS", "39.05", "", "1.00", "", "390.05", "", "0.00", "0.00", "0.00", "", "0.00", "0.00", "ZMW"],
+        ["W009", "MBAO ALISON", "WS", "41.15", "", "1.00", "", "423.25", "", "0.00", "0.00", "0.00", "", "0.00", "0.00", "ZMW"],
+        ["W011", "ZUNDA JOHN", "WS", "37.81", "", "1.00", "", "393.51", "", "0.00", "0.00", "387.10", "", "0.00", "0.00", "ZMW"],
+        ["W018", "SILUNOWE KEMAY", "WS", "60.76", "", "1.00", "", "632.36", "", "0.00", "0.00", "0.00", "", "0.00", "0.00", "ZMW"],
+        ["W019", "CHANDA STEPHEN C", "WS", "54.19", "", "1.00", "", "563.93", "", "0.00", "0.00", "571.60", "", "0.00", "0.00", "ZMW"],
+        ["W028", "PHIRI ALBERT", "WS", "0.00", "", "1.00", "", "233.20", "", "0.00", "0.00", "509.74", "", "0.00", "0.00", "ZMW"],
+        ["W029", "KAUMBA JASON", "WS", "31.48", "", "1.00", "", "327.64", "", "0.00", "0.00", "233.20", "", "0.00", "0.00", "ZMW"],
+        ["W034", "NKOMA CHARLES", "WS", "138.26", "", "1.00", "", "1438.94", "", "0.00", "0.00", "296.16", "", "0.00", "0.00", "ZMW"],
+        ["W046", "MITAMBO HAPPY", "WS", "52.04", "", "1.00", "", "541.56", "", "0.00", "0.00", "1300.68", "", "0.00", "0.00", "ZMW"],
+        ["W047", "NKWETO HAGGAI", "WS", "29.81", "", "1.00", "", "310.23", "", "0.00", "0.00", "489.52", "", "0.00", "0.00", "ZMW"],
+        ["W056", "CHILUBA ABRAHAM", "WS", "44.10", "", "1.00", "", "459.02", "", "0.00", "0.00", "280.42", "", "0.00", "0.00", "ZMW"],
+        ["W062", "MFULA FRANK", "WS", "34.69", "", "1.00", "", "361.00", "", "0.00", "0.00", "414.92", "", "0.00", "0.00", "ZMW"],
+        ["W063", "MATATWALI BAGGY", "WS", "46.62", "", "1.00", "", "485.22", "", "0.00", "0.00", "326.34", "", "0.00", "0.00", "ZMW"],
+        ["W067", "NOISA EMANUEL", "WS", "54.19", "", "1.00", "", "563.93", "", "0.00", "0.00", "438.60", "", "0.00", "0.00", "ZMW"],
+        ["W070", "MBAMBALLEONAR", "WS", "49.26", "", "1.00", "", "512.66", "", "0.00", "0.00", "509.74", "", "0.00", "0.00", "ZMW"],
+        ["W074", "MUSONDA NDHLOV", "WS", "56.71", "", "1.00", "", "590.21", "", "0.00", "0.00", "463.40", "", "0.00", "0.00", "ZMW"],
+        ["W075", "KATONGO RAPHAEL", "WS", "51.66", "", "1.00", "", "537.70", "", "0.00", "0.00", "533.50", "", "0.00", "0.00", "ZMW"],
+        ["W078", "MULA NKWETOX", "WS", "0.00", "", "1.00", "", "307.68", "", "0.00", "0.00", "486.04", "", "0.00", "0.00", "ZMW"],
+        ["W080", "CHISALA EVANS", "WS", "54.17", "", "1.00", "", "563.79", "", "0.00", "0.00", "307.68", "", "0.00", "0.00", "ZMW"],
+        ["W093", "LINGU ABRAHAM", "WS", "94.57", "", "1.00", "", "984.19", "", "0.00", "0.00", "509.62", "", "0.00", "0.00", "ZMW"],
+        ["W099", "KANYINJI JOHN", "WS", "83.08", "", "1.00", "", "864.60", "", "0.00", "0.00", "889.62", "", "0.00", "0.00", "ZMW"],
+        ["W100", "CHIPILI GODWIN", "WS", "66.40", "", "1.00", "", "691.04", "", "0.00", "0.00", "781.52", "", "0.00", "0.00", "ZMW"],
+        ["W101", "MUSONDA CHAWA", "WS", "54.19", "", "1.00", "", "563.93", "", "0.00", "0.00", "624.64", "", "0.00", "0.00", "ZMW"],
+        ["W103", "CHANDA NICHOLAS", "WS", "54.19", "", "1.00", "", "563.93", "", "0.00", "0.00", "509.74", "", "0.00", "0.00", "ZMW"],
+        ["W108", "CHILESHE FELIX", "WS", "43.68", "", "1.00", "", "454.36", "", "0.00", "0.00", "509.74", "", "0.00", "0.00", "ZMW"],
+        ["W111", "MAMBWE NORMANI", "WS", "33.17", "", "1.00", "", "345.19", "", "0.00", "0.00", "410.88", "", "0.00", "0.00", "ZMW"],
+        ["W115", "MANTANGA COLLIN", "WS", "54.19", "", "1.00", "", "563.93", "", "0.00", "0.00", "312.02", "", "0.00", "0.00", "ZMW"],
+        ["W118", "CHIWALA NTUNGW", "MIC", "85.71", "", "1.00", "", "892.01", "", "0.00", "0.00", "509.74", "", "0.00", "0.00", "ZMW"],
+        ["W121", "MUNANYANGA MIC", "01", "41.54", "", "1.00", "", "432.30", "", "0.00", "0.00", "806.30", "", "0.00", "0.00", "ZMW"],
+        ["W123", "YOLAMU DERRICK", "01", "40.43", "", "1.00", "", "420.81", "", "0.00", "0.00", "390.76", "", "0.00", "0.00", "ZMW"],
+        ["W123", "LEWIS", "WS", "75.20", "", "1.00", "", "782.64", "", "0.00", "0.00", "380.38", "", "0.00", "0.00", "ZMW"],
+        ["W134", "MVENYA LEWIS", "WS", "144.80", "", "1.00", "", "1507.04", "", "0.00", "0.00", "707.44", "", "0.00", "0.00", "ZMW"],
+        ["W135", "MIWANDA DUNCA", "WS", "66.83", "", "1.00", "", "695.25", "", "0.00", "0.00", "1362.24", "", "0.00", "0.00", "ZMW"],
+        ["W149", "BVALYA GODFREY", "WS", "57.97", "", "1.00", "", "603.35", "", "0.00", "0.00", "628.70", "", "0.00", "0.00", "ZMW"],
+        ["W156", "DAKA THOMSON", "WS", "29.78", "", "1.00", "", "309.90", "", "0.00", "0.00", "545.38", "", "0.00", "0.00", "ZMW"],
+        ["W161", "NYIRONGO PATSON", "WS", "41.54", "", "1.00", "", "432.30", "", "0.00", "0.00", "280.12", "", "0.00", "0.00", "ZMW"],
+        ["W167", "MUTEMBA JULIUS", "WS", "41.54", "", "1.00", "", "432.30", "", "0.00", "0.00", "390.76", "", "0.00", "0.00", "ZMW"],
+        ["W179", "MWALE ARIEL", "WS", "54.96", "", "1.00", "", "572.00", "", "0.00", "0.00", "517.04", "", "0.00", "0.00", "ZMW"]
+      ]
+    }
+  ],
+  "text_blocks": [
+    "DATE PRINTED: 01/12/2022",
+    "PAGE: 3",
+    "SARO AGRO INDUSTRIAL LTD",
+    "DEDUCTIONS BY EMP ID",
+    "MONTH ENDING: November,2022",
+    "CLASS: Saro Agro Payroll"
+  ]
+}
+
+=== Page 4 ===
+{
+  "page_type": "table",
+  "continued_from_previous_page": true,
+  "tables": [
+    {
+      "title": null,
+      "headers": ["EMP ID", "NAME", "CLASS", "DEDUCTION 1", "DEDUCTION 2", "DEDUCTION 3", "DEDUCTION 4", "DEDUCTION 5", "DEDUCTION 6", "DEDUCTION 7", "DEDUCTION 8", "DEDUCTION 9", "DEDUCTION 10", "DEDUCTION 11", "DEDUCTION 12", "DEDUCTION 13", "DEDUCTION 14", "DEDUCTION 15", "DEDUCTION 16", "DEDUCTION 17", "DEDUCTION 18", "DEDUCTION 19", "DEDUCTION 20", "DEDUCTION 21", "DEDUCTION 22", "DEDUCTION 23", "DEDUCTION 24", "DEDUCTION 25", "DEDUCTION 26", "DEDUCTION 27", "DEDUCTION 28", "DEDUCTION 29", "DEDUCTION 30", "DEDUCTION 31", "DEDUCTION 32", "DEDUCTION 33", "DEDUCTION 34", "DEDUCTION 35", "DEDUCTION 36", "DEDUCTION 37", "DEDUCTION 38", "DEDUCTION 39", "DEDUCTION 40", "DEDUCTION 41", "DEDUCTION 42", "DEDUCTION 43", "DEDUCTION 44", "DEDUCTION 45", "DEDUCTION 46", "DEDUCTION 47", "DEDUCTION 48", "DEDUCTION 49", "DEDUCTION 50", "DEDUCTION 51", "DEDUCTION 52", "DEDUCTION 53", "DEDUCTION 54", "DEDUCTION 55", "DEDUCTION 56", "DEDUCTION 57", "DEDUCTION 58", "DEDUCTION 59", "DEDUCTION 60", "DEDUCTION 61", "DEDUCTION 62", "DEDUCTION 63", "DEDUCTION 64", "DEDUCTION 65", "DEDUCTION 66", "DEDUCTION 67", "DEDUCTION 68", "DEDUCTION 69", "DEDUCTION 70", "DEDUCTION 71", "DEDUCTION 72", "DEDUCTION 73", "DEDUCTION 74", "DEDUCTION 75", "DEDUCTION 76", "DEDUCTION 77", "DEDUCTION 78", "DEDUCTION 79", "DEDUCTION 80", "DEDUCTION 81", "DEDUCTION 82", "DEDUCTION 83", "DEDUCTION 84", "DEDUCTION 85", "DEDUCTION 86", "DEDUCTION 87", "DEDUCTION 88", "DEDUCTION 89", "DEDUCTION 90", "DEDUCTION 91", "DEDUCTION 92", "DEDUCTION 93", "DEDUCTION 94", "DEDUCTION 95", "DEDUCTION 96", "DEDUCTION 97", "DEDUCTION 98", "DEDUCTION 99", "DEDUCTION 100", "DEDUCTION 101", "DEDUCTION 102", "DEDUCTION 103", "DEDUCTION 104", "DEDUCTION 105", "DEDUCTION 106", "DEDUCTION 107", "DEDUCTION 108", "DEDUCTION 109", "DEDUCTION 110", "DEDUCTION 111", "DEDUCTION 112", "DEDUCTION 113", "DEDUCTION 114", "DEDUCTION 115", "DEDUCTION 116", "DEDUCTION 117", "DEDUCTION 118", "DEDUCTION 119", "DEDUCTION 120", "DEDUCTION 121", "DEDUCTION 122", "DEDUCTION 123", "DEDUCTION 124", "DEDUCTION 125", "DEDUCTION 126", "DEDUCTION 127", "DEDUCTION 128", "DEDUCTION 129", "DEDUCTION 130", "DEDUCTION 131", "DEDUCTION 132", "DEDUCTION 133", "DEDUCTION 134", "DEDUCTION 135", "DEDUCTION 136", "DEDUCTION 137", "DEDUCTION 138", "DEDUCTION 139", "DEDUCTION 140", "DEDUCTION 141", "DEDUCTION 142", "DEDUCTION 143", "DEDUCTION 144", "DEDUCTION 145", "DEDUCTION 146", "DEDUCTION 147", "DEDUCTION 148", "DEDUCTION 149", "DEDUCTION 150", "DEDUCTION 151", "DEDUCTION 152", "DEDUCTION 153", "DEDUCTION 154", "DEDUCTION 155", "DEDUCTION 156", "DEDUCTION 157", "DEDUCTION 158", "DEDUCTION 159", "DEDUCTION 160", "DEDUCTION 161", "DEDUCTION 162", "DEDUCTION 163", "DEDUCTION 164", "DEDUCTION 165", "DEDUCTION 166", "DEDUCTION 167", "DEDUCTION 168", "DEDUCTION 169", "DEDUCTION 170", "DEDUCTION 171", "DEDUCTION 172", "DEDUCTION 173", "DEDUCTION 174", "DEDUCTION 175", "DEDUCTION 176", "DEDUCTION 177", "DEDUCTION 178", "DEDUCTION 179", "DEDUCTION 180", "DEDUCTION 181", "DEDUCTION 182", "DEDUCTION 183", "DEDUCTION 184", "DEDUCTION 185", "DEDUCTION 186", "DEDUCTION 187", "DEDUCTION 188", "DEDUCTION 189", "DEDUCTION 190", "DEDUCTION 191", "DEDUCTION 192", "DEDUCTION 193", "DEDUCTION 194", "DEDUCTION 195", "DEDUCTION 196", "DEDUCTION 197", "DEDUCTION 198", "DEDUCTION 199", "DEDUCTION 200", "DEDUCTION 201", "DEDUCTION 202", "DEDUCTION 203", "DEDUCTION 204", "DEDUCTION 205", "DEDUCTION 206", "DEDUCTION 207", "DEDUCTION 208", "DEDUCTION 209", "DEDUCTION 210", "DEDUCTION 211", "DEDUCTION 212", "DEDUCTION 213", "DEDUCTION 214", "DEDUCTION 215", "DEDUCTION 216", "DEDUCTION 217", "DEDUCTION 218", "DEDUCTION 219", "DEDUCTION 220", "DEDUCTION 221", "DEDUCTION 222", "DEDUCTION 223", "DEDUCTION 224", "DEDUCTION 225", "DEDUCTION 226", "DEDUCTION 227", "DEDUCTION 228", "DEDUCTION 229", "DEDUCTION 230", "DEDUCTION 231", "DEDUCTION 232", "DEDUCTION 233", "DEDUCTION 234", "DEDUCTION 235", "DEDUCTION 236", "DEDUCTION 237", "DEDUCTION 238", "DEDUCTION 239", "DEDUCTION 240", "DEDUCTION 241", "DEDUCTION 242", "DEDUCTION 243", "DEDUCTION 244", "DEDUCTION 245", "DEDUCTION 246", "DEDUCTION 247", "DEDUCTION 248", "DEDUCTION 249", "DEDUCTION 250", "DEDUCTION 251", "DEDUCTION 252", "DEDUCTION 253", "DEDUCTION 254", "DEDUCTION 255", "DEDUCTION 256", "DEDUCTION 257", "DEDUCTION 258", "DEDUCTION 259", "DEDUCTION 260", "DEDUCTION 261", "DEDUCTION 262", "DEDUCTION 263", "DEDUCTION 264", "DEDUCTION 265", "DEDUCTION 266", "DEDUCTION 267", "DEDUCTION 268", "DEDUCTION 269", "DEDUCTION 270", "DEDUCTION 271", "DEDUCTION 272", "DEDUCTION 273", "DEDUCTION 274", "DEDUCTION 275", "DEDUCTION 276", "DEDUCTION 277", "DEDUCTION 278", "DEDUCTION 279", "DEDUCTION 280", "DEDUCTION 281", "DEDUCTION 282", "DEDUCTION 283", "DEDUCTION 284", "DEDUCTION 285", "DEDUCTION 286", "DEDUCTION 287", "DEDUCTION 288", "DEDUCTION 289", "DEDUCTION 290", "DEDUCTION 291", "DEDUCTION 292", "DEDUCTION 293", "DEDUCTION 294", "DEDUCTION 295", "DEDUCTION 296", "DEDUCTION 297", "DEDUCTION 298", "DEDUCTION 299", "DEDUCTION 300", "DEDUCTION 301", "DEDUCTION 302", "DEDUCTION 303", "DEDUCTION 304", "DEDUCTION 305", "DEDUCTION 306", "DEDUCTION 307", "DEDUCTION 308", "DEDUCTION 309", "DEDUCTION 310", "DEDUCTION 311", "DEDUCTION 312", "DEDUCTION 313", "DEDUCTION 314", "DEDUCTION 315", "DEDUCTION 316", "DEDUCTION 317", "DEDUCTION 318", "DEDUCTION 319", "DEDUCTION 320", "DEDUCTION 321", "DEDUCTION 322", "DEDUCTION 323", "DEDUCTION 324", "DEDUCTION 325", "DEDUCTION 326", "DEDUCTION 327", "DEDUCTION 328", "DEDUCTION 329", "DEDUCTION 330", "DEDUCTION 331", "DEDUCTION 332", "DEDUCTION 333", "DEDUCTION 334", "DEDUCTION 335", "DEDUCTION 336", "DEDUCTION 337", "DEDUCTION 338", "DEDUCTION 339", "DEDUCTION 340", "DEDUCTION 341", "DEDUCTION 342", "DEDUCTION 343", "DEDUCTION 344", "DEDUCTION 345", "DEDUCTION 346", "DEDUCTION 347", "DEDUCTION 348", "DEDUCTION 349", "DEDUCTION 350", "DEDUCTION 351", "DEDUCTION 352", "DEDUCTION 353", "DEDUCTION 354", "DEDUCTION 355", "DEDUCTION 356", "DEDUCTION 357", "DEDUCTION 358", "DEDUCTION 359", "DEDUCTION 360", "DEDUCTION 361", "DEDUCTION 362", "DEDUCTION 363", "DEDUCTION 364", "DEDUCTION 365", "DEDUCTION 366", "DEDUCTION 367", "DEDUCTION 368", "DEDUCTION 369", "DEDUCTION 370", "DEDUCTION 371", "DEDUCTION 372", "DEDUCTION 373", "DEDUCTION 374", "DEDUCTION 375", "DEDUCTION 376", "DEDUCTION 377", "DEDUCTION 378", "DEDUCTION 379", "DEDUCTION 380", "DEDUCTION 381", "DEDUCTION 382", "DEDUCTION 383", "DEDUCTION 384", "DEDUCTION 385", "DEDUCTION 386", "DEDUCTION 387", "DEDUCTION 388", "DEDUCTION 389", "DEDUCTION 390", "DEDUCTION 391", "DEDUCTION 392", "DEDUCTION 393", "DEDUCTION 394", "DEDUCTION 395", "DEDUCTION 396", "DEDUCTION 397", "DEDUCTION 398", "DEDUCTION 399", "DEDUCTION 400", "DEDUCTION 401", "DEDUCTION 402", "DEDUCTION 403", "DEDUCTION 404", "DEDUCTION 405", "DEDUCTION 406", "DEDUCTION 407", "DEDUCTION 408", "DEDUCTION 409", "DEDUCTION 410", "DEDUCTION 411", "DEDUCTION 412", "DEDUCTION 413", "DEDUCTION 414", "DEDUCTION 415", "DEDUCTION 416", "DEDUCTION 417", "DEDUCTION 418", "DEDUCTION 419", "DEDUCTION 420", "DEDUCTION 421", "DEDUCTION 422", "DEDUCTION 423", "DEDUCTION 424", "DEDUCTION 425", "DEDUCTION 426", "DEDUCTION 427", "DEDUCTION 428", "DEDUCTION 429", "DEDUCTION 430", "DEDUCTION 431", "DEDUCTION 432", "DEDUCTION 433", "DEDUCTION 434", "DEDUCTION 435", "DEDUCTION 436", "DEDUCTION 437", "DEDUCTION 438", "DEDUCTION 439", "DEDUCTION 440", "DEDUCTION 441", "DEDUCTION 442", "DEDUCTION 443", "DEDUCTION 444", "DEDUCTION 445", "DEDUCTION 446", "DEDUCTION 447", "DEDUCTION 448", "DEDUCTION 449", "DEDUCTION 450", "DEDUCTION 451", "DEDUCTION 452", "DEDUCTION 453", "DEDUCTION 454", "DEDUCTION 455", "DEDUCTION 456", "DEDUCTION 457", "DEDUCTION 458", "DEDUCTION 459", "DEDUCTION 460", "DEDUCTION 461", "DEDUCTION 462", "
+
+--- RETRY ---
+
+```json
+{
+  "page_type": "table",
+  "continued_from_previous_page": true,
+  "tables": [
+    {
+      "title": null,
+      "headers": ["EMP ID", "NAME", "CLASS", "BASIC PAY", "ALLOWANCE", "GROSS PAY", "NSSF", "PAYE", "LOAN", "TOTAL DEDUCTIONS", "NET PAY", "CURRENCY"],
+      "rows": [
+        ["W182", "MBAMBO DOUBT", "WS", "96.22", "1.00", "1,001.38", "0.00", "0.00", "905.16", "0.00", "0.00", "ZMW"],
+        ["W183", "KALAIJ LITIA", "WS", "45.28", "1.00", "471.28", "0.00", "0.00", "426.00", "0.00", "0.00", "ZMW"],
+        ["W186", "NARUYANDA OSTBEI", "WS", "75.20", "1.00", "782.64", "0.00", "0.00", "707.44", "0.00", "0.00", "ZMW"],
+        ["W187", "CHIPANTA JOSHUA", "WS", "77.92", "1.00", "810.96", "0.00", "0.00", "733.04", "0.00", "0.00", "ZMW"],
+        ["W188", "ZULU JOSEPH", "WS", "0.00", "1.00", "648.00", "0.00", "0.00", "648.00", "0.00", "0.00", "ZMW"],
+        ["W191", "LUPAPA NORDE", "WS", "43.35", "1.00", "451.17", "0.00", "0.00", "407.82", "0.00", "0.00", "ZMW"],
+        ["W201", "CHILUMBU MARTIN", "WS", "45.28", "1.00", "471.28", "0.00", "0.00", "426.00", "0.00", "0.00", "ZMW"],
+        ["W202", "TEMBO ASWEL", "WS", "96.22", "1.00", "1,001.38", "0.00", "0.00", "905.16", "0.00", "0.00", "ZMW"],
+        ["W205", "BANDA BRIAN", "WS", "40.43", "1.00", "420.81", "0.00", "0.00", "380.38", "0.00", "0.00", "ZMW"],
+        ["W206", "LIKANDO MATIAS", "WS", "69.42", "1.00", "722.50", "0.00", "0.00", "653.08", "0.00", "0.00", "ZMW"],
+        ["W211", "PHIRI VELEMU", "WS", "66.83", "1.00", "695.53", "0.00", "0.00", "628.70", "0.00", "0.00", "ZMW"],
+        ["W214", "HATENAMBO MIPAND", "WS", "46.62", "1.00", "485.22", "0.00", "0.00", "438.60", "0.00", "0.00", "ZMW"],
+        ["W219", "MUKABILA BRIAN", "WS", "44.10", "1.00", "459.02", "0.00", "0.00", "414.02", "0.00", "0.00", "ZMW"],
+        ["W221", "MJALA WILROAD", "WS", "0.00", "1.00", "408.44", "0.00", "0.00", "408.44", "0.00", "0.00", "ZMW"],
+        ["W227", "MUKWATO KINGDOO", "WS", "54.18", "1.00", "563.90", "0.00", "0.00", "509.72", "0.00", "0.00", "ZMW"],
+        ["W241", "CHISANGA MATHEW WS", "WS", "41.54", "1.00", "432.30", "0.00", "0.00", "390.76", "0.00", "0.00", "ZMW"],
+        ["W250", "MASUKU PUMULO D", "WS", "41.54", "1.00", "432.30", "0.00", "0.00", "390.76", "0.00", "0.00", "ZMW"],
+        ["W251", "LEMBA TEMAY", "WS", "54.20", "1.00", "564.12", "0.00", "0.00", "509.92", "0.00", "0.00", "ZMW"],
+        ["W260", "MWENIPASCAL", "WS", "54.19", "1.00", "563.95", "0.00", "0.00", "509.74", "0.00", "0.00", "ZMW"],
+        ["W261", "CHITTA GODFREY S", "WS", "64.27", "1.00", "668.89", "0.00", "0.00", "604.62", "0.00", "0.00", "ZMW"],
+        ["W263", "MUGALA HAIRREY", "WS", "64.70", "1.00", "673.30", "0.00", "0.00", "608.60", "0.00", "0.00", "ZMW"],
+        ["W264", "PHIRI DAVIES", "WS", "64.27", "1.00", "668.89", "0.00", "0.00", "604.62", "0.00", "0.00", "ZMW"],
+        ["W265", "MPOMA DOMINC WS", "WS", "63.65", "1.00", "662.39", "0.00", "0.00", "598.74", "0.00", "0.00", "ZMW"],
+        ["W266", "MWANSA CHIVEE", "WS", "53.10", "1.00", "552.58", "0.00", "0.00", "499.48", "0.00", "0.00", "ZMW"],
+        ["W267", "MWANANIRA ABED WS", "WS", "63.65", "1.00", "662.39", "0.00", "0.00", "598.74", "0.00", "0.00", "ZMW"],
+        ["W270", "MUKUNGULE SHAJO", "WS", "29.81", "1.00", "310.23", "0.00", "0.00", "280.42", "0.00", "0.00", "ZMW"],
+        ["W271", "KABALATA RUELOF", "01", "58.81", "1.00", "612.11", "0.00", "0.00", "553.30", "0.00", "0.00", "ZMW"],
+        ["W272", "BWALYA STANLEY", "001", "58.81", "1.00", "612.11", "0.00", "0.00", "553.30", "0.00", "0.00", "ZMW"],
+        ["W273", "MUZIKE CHRISPIN", "01", "0.00", "1.00", "494.49", "0.00", "0.00", "494.49", "0.00", "0.00", "ZMW"],
+        ["W274", "NYALONGWE JOHN", "01", "58.81", "1.00", "612.11", "0.00", "0.00", "553.30", "0.00", "0.00", "ZMW"],
+        ["W275", "CHONGO CHILAMBW", "01", "58.81", "1.00", "612.11", "0.00", "0.00", "553.30", "0.00", "0.00", "ZMW"],
+        ["W276", "MOOTA PETHAS", "01", "58.81", "1.00", "612.11", "0.00", "0.00", "553.30", "0.00", "0.00", "ZMW"],
+        ["W280", "CHILONCO EMMANU", "WS", "54.19", "1.00", "563.95", "0.00", "0.00", "509.74", "0.00", "0.00", "ZMW"],
+        ["W282", "MWAFE POTTPHER", "WS", "49.28", "1.00", "520.18", "0.00", "0.00", "470.20", "0.00", "0.00", "ZMW"],
+        ["WS004", "KAYOBA FRANCIS", "WS", "41.57", "1.00", "432.63", "0.00", "0.00", "391.06", "0.00", "0.00", "ZMW"],
+        ["WS009", "MWANGULA RICHA", "WS", "41.54", "1.00", "432.30", "0.00", "0.00", "390.76", "0.00", "0.00", "ZMW"],
+        ["WS012", "CHILLIYA PROSPER", "WS", "34.01", "1.00", "353.95", "0.00", "0.00", "319.94", "0.00", "0.00", "ZMW"],
+        ["WS033", "KAMWENGO ENOC", "WS", "36.53", "1.00", "380.45", "0.00", "0.00", "343.90", "0.00", "0.00", "ZMW"],
+        ["WS035", "KATELE KALENDE H", "WS", "53.10", "1.00", "552.58", "0.00", "0.00", "499.48", "0.00", "0.00", "ZMW"],
+        ["WS044", "CHISENGA GILBER", "WS", "53.10", "1.00", "552.58", "0.00", "1.00", "499.48", "0.00", "0.00", "ZMW"]
+      ]
+    }
+  ],
+  "text_blocks": []
+}
+```
+
+=== Page 5 ===
+{
+  "page_type": "mixed",
+  "continued_from_previous_page": true,
+  "tables": [
+    {
+      "title": null,
+      "headers": ["EMPLOYEE", "DEPT", "BASIC PAY", "HOUSING ALLOWANCE", "TRANSPORT ALLOWANCE", "MEAL ALLOWANCE", "OTHER ALLOWANCE", "TOTAL EARNINGS", "PAYE", "NSSF", "WCF", "UNION DUES", "TOTAL DEDUCTIONS", "NET PAY"],
+      "rows": [
+        ["WS042 SAMAVU GRAHAM WS", "", "53.10", "1.00", "", "552.58", "", "606.68", "", "", "", "0.00", "606.68", ""],
+        ["WS05 LIYONDO CHARLES WS", "", "0.00", "1.00", "", "375.72", "", "376.72", "", "", "", "0.00", "376.72", ""],
+        ["WS10 MULENGA EVANS WS", "", "44.10", "1.00", "", "459.02", "", "504.12", "", "", "", "0.00", "504.12", ""],
+        ["WS59 MWEPYA JOSEPH C WS", "", "61.78", "1.00", "", "642.94", "", "704.72", "", "", "", "0.00", "704.72", ""],
+        ["WS13 MAVILA GASTON M WS", "", "33.17", "1.00", "", "345.19", "", "378.36", "", "", "", "0.00", "378.36", ""],
+        ["WS66 HAMBAYIMOONO WS", "", "45.28", "1.00", "", "471.28", "", "516.56", "", "", "", "0.00", "516.56", ""],
+        ["WS69 PHIRI STEVEN WS", "", "66.80", "1.00", "", "695.20", "", "762.00", "", "", "", "0.00", "762.00", ""],
+        ["WS75 SIMFUKWE JOSEPH WS", "", "64.70", "1.00", "", "673.30", "", "738.00", "", "", "", "0.00", "738.00", ""],
+        ["WS83 SHAMANO WOODR WS", "", "35.32", "1.00", "", "367.56", "", "402.88", "", "", "", "0.00", "402.88", ""],
+        ["WS87 LENGWE KENNEDY WS", "", "35.32", "1.00", "", "367.56", "", "402.88", "", "", "", "0.00", "402.88", ""],
+        ["WS91 SENTHAGAI WS", "", "51.68", "1.00", "", "537.84", "", "589.52", "", "", "", "0.00", "589.52", ""],
+        ["WS96 BANDA SAMSON WS", "", "66.81", "1.00", "", "695.31", "", "762.12", "", "", "", "0.00", "762.12", ""],
+        ["WS99 PHIRI JACKSON WS", "", "41.54", "1.00", "", "432.30", "", "473.84", "", "", "", "0.00", "473.84", ""],
+        ["WS201 MUTALE SYDNEY WS", "", "54.19", "1.00", "", "563.93", "", "618.12", "", "", "", "0.00", "618.12", ""],
+        ["WS206 MAKUNGA SURPLUS WS", "", "44.86", "1.00", "", "466.90", "", "511.76", "", "", "", "0.00", "511.76", ""],
+        ["DEDUCTION TOTAL", "", "168", "", "10515.69", "168.00", "111592.02", "47456.79", "101476.33", "47456.79", "", "", "", ""],
+        ["COMPANY TOTALS", "", "168", "", "10515.69", "168.00", "111592.02", "47456.79", "101476.33", "47456.79", "", "", "", ""]
+      ]
+    }
+  ],
+  "text_blocks": [
+    "DATE PRINTED: 01/12/2022",
+    "SARO AGRO INDUSTRIAL LTD",
+    "DEDUCTIONS BY EMP ID",
+    "MONTH ENDING: November 2022",
+    "CLASS: Saro Agro Payroll",
+    "PAGE: 5"
+  ]
+}

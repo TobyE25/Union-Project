@@ -1,0 +1,873 @@
+=== Page 1 ===
+{
+  "page_type": "text",
+  "continued_from_previous_page": false,
+  "tables": [],
+  "text_blocks": [
+    "COLLECTIVE AGREEMENT",
+    "BETWEEN",
+    "ZAMBIA SEED COMPANY LTD",
+    "AND",
+    "NATIONAL UNION OF",
+    "COMMERCIAL",
+    "AND",
+    "INDUSTRIAL WORKERS"
+  ]
+}
+
+=== Page 2 ===
+{
+  "page_type": "text",
+  "continued_from_previous_page": false,
+  "tables": [],
+  "text_blocks": [
+    "COLLECTIVE AGREEMENT",
+    "BETWEEN",
+    "ZAMBIA SEED COMPANY LTD",
+    "AND",
+    "NATIONAL UNION OF COMMERCIAL",
+    "AND",
+    "INDUSTRIAL WORKERS",
+    "1ST APRIL 2009 TO 31ST MARCH 2011"
+  ]
+}
+
+=== Page 3 ===
+{
+  "page_type": "text",
+  "continued_from_previous_page": false,
+  "tables": [],
+  "text_blocks": [
+    "COLLECTIVE AGREEMENT",
+    "BETWEEN",
+    "ZAMBIA SEED COMPANY LIMITED",
+    "AND",
+    "NATIONAL UNION OF COMMERCIAL AND INDUSTRIAL WORKERS",
+    "(i) This AGREEMENT is made this 5th day of February 2009 (year Two Thousand and nine) between ZAMBIA SEED COMPANY LIMITED (hereinafter called \"Zamseed\") whose registered office is situated at Plot No. 4297 Buyantanshi Road, Lusaka, of one part, and the NATIONAL UNION OF COMMERCIAL AND INDUSTRIAL WORKERS, (hereinafter called \"The Union\"), whose registered office is situated at Plot No. 17 Obote Avenue, Kitwe, of other part.",
+    "It is HEREBY stipulated and agreed as follows: -",
+    "(ii) A. INTERPRETATION",
+    "A1. \"Employer\" shall mean Zambia Seed Company Limited. (Zamseed)",
+    "A2. \"Company\" means Zambia Seed Company Limited.",
+    "A3. \"Employee\" shall mean any person engaged by the employer to render service in Agreement and in accordance with the provisions of the Employment Act CAP 268 of the Laws of Zambia.",
+    "A4. \"Union\" shall mean the National Union of Commercial and Industrial Workers, a Trade Union duly constituted and registered under the provisions of the Industrial and Labour Relations Act No. 27 of 1993.",
+    "A5. Employee's dependants shall mean the employee's registered spouse plus six biological children under the age of 21 years.",
+    "A6. \"Agreement\" means the Collective Agreement signed between the Company and the Union in which terms and conditions of service have been collectively agreed as contained herein.",
+    "A7. \"Zamseed Unionised Scales\" (ZUS) refer to scales for Unionised members of staff employed by Zamseed.",
+    "B. CONDITIONS OF AGREEMENT",
+    "This Collective Agreement supersedes any previous agreements entered into between the parties hereto.",
+    "B1. Except otherwise specifically stated, the provisions of this agreement shall come into force as from 1st April 2009 and shall remain in force for a continuous period of two years unless before the end of the"
+  ]
+}
+
+=== Page 4 ===
+{
+  "page_type": "text",
+  "continued_from_previous_page": false,
+  "tables": [],
+  "text_blocks": [
+    "said period they are amended or revised by mutual consent of the parties involved or replaced by a subsequent agreement.",
+    "B2. The Agreement shall terminate summarily in the event of either the Company or the Union ceasing to be a legal entity;",
+    "B3. The Agreement may be terminated by either party giving three months notice in writing to the other to that effect.",
+    "C. COMMUNICATION",
+    "Where the employer is required to serve upon any employee written notice relating to his terms and conditions of service or his occupation of the employer's property, such notice shall be deemed to have been properly served if it shall have been handed to the employee or delivered to his/her last known place of abode or posted upon any board permanently kept by the employer for the purpose of communicating information to the employees.",
+    "D. OBJECTIVES OF THE AGREEMENT",
+    "It is hereby realised and agreed that the advancement of employees' livelihood depends on the success of the Company. The Company expects its employees to manifest loyalty, devotion to maintain a high standard of discipline, efficiency and hard work. The Company is also concerned with the well-being and security of all its employees. Both the Company and the Union have obligations, which may be summarised as follows:-",
+    "D1. Determination of an equitable pay structure in line with conditions prevailing in the Company and the economy in general.",
+    "D2. Improvement of morale and industrial relations.",
+    "D3. Increased work output and overall performance.",
+    "D4. Reduction in labour turnover.",
+    "(iii) MANAGEMENT RESPONSIBILITIES",
+    "1. It is Management's responsibility to conduct the affairs of the Company and manage its business operations in such a manner as it sees fit and beneficial to the Company.",
+    "2. Accordingly, Management reserves discretion:-",
+    "(a) to manage the Company's business, i.e. direct and control its operations and workforce including working times, methods and manner of work allocations and number of employees required in any section.",
+    "(b) to control and regulate the use of all property owned or used by the Company.",
+    "(c) to promote, demote, transfer, employ, train, discipline and discharge employees. Where the employee or Union feels aggrieved, however grievance and appeal procedures should be resorted to."
+  ]
+}
+
+=== Page 5 ===
+{
+  "page_type": "text",
+  "continued_from_previous_page": true,
+  "tables": [],
+  "text_blocks": [
+    "(d) to make rules and regulations it considers necessary or advisable for the orderly, efficient and safe conduct of business in the best interest of the Company and its employees.",
+    "(e) to determine the work to be done, to establish the method, speed and quality of such work.",
+    "(f) to enforce and maintain disciplinary policy and its administration as contained in the Agreement.",
+    "(g) To afford reasonable assistance and facilities to the union to carryout their legitimate functions.",
+    "(h) to redefine any particular job or to change the title of any job or content of the duties and activities pertaining to such a job",
+    "(iv) UNION RESPONSIBILITIES",
+    "1. The Union shall have the right to exercise the functions of a Union as covered by the provisions of the Recognition Agreement and shall exercise such functions in accordance with recognised Trade Unions principles and practices as contained in their Union Constitution and with the provisions contained in section 5 to 27 of the Industrial and Labour Relations Act.",
+    "2. The Union shall have the right to present to Management, suggestions in writing, for the benefit of its members provided that such suggestions are relevant to the Company and its activities.",
+    "3. The Union will not unreasonably obstruct programmes and plans to cut Costs provided such is communicated to it in good time.",
+    "4. Union Leave",
+    "Branch officials shall not suffer loss of their basic earnings in respect of time spent in carrying out their duties as Union officials within the terms of this agreement and provided that in the case of leave for training purposes the employer shall not unreasonably withhold permission for its employees to attend Union courses, seminars and leave requested for domestic Union business shall be considered by the employer and shall not be unreasonably withheld nor shall unreasonable time be requested for by the Union officials. Its activities shall in no way interfere with the smooth running of the operations of the Company and shall be subject to Management approval. However, such approval shall not be withheld unreasonably.",
+    "5. The Union shall honour and follow procedures laid down in agreements mutually reached between the Company and the Union.",
+    "(v) CONDITIONS OF SERVICE",
+    "1.0 RECRUITMENT",
+    "1.1 The Company shall recruit employees in accordance with existing labour laws. The Company will however, consider serving employees first when filling vacant positions.",
+    "1.2 Employees shall work in such places in Zambia or elsewhere as the Company may deem fit from time to time."
+  ]
+}
+
+=== Page 6 ===
+{
+  "page_type": "text",
+  "continued_from_previous_page": false,
+  "tables": [],
+  "text_blocks": [
+    "1.3 It is Company policy to give priority of employment to Zambians. When no suitably qualified Zambian is available within the Company, the opportunity shall be given to Zambians outside the Company.",
+    "1.4 If, by virtue of his engagement an employee is required to travel from his usual place of residence to a place of initial employment, the Company will provide transport or reimburse the cost of travel for the employee, his family and personal effects.",
+    "1.5 Employees shall be recruited and appointed to positions on fixed term contract of employment. The duration of the contracts will vary depending on positions.",
+    "2.0 PROBATION",
+    "2.1 An employee hired by the Company shall serve a probationary period of three (3) months from the date of first engagement before being considered for confirmation to the Company's permanent establishment.",
+    "2.2 While under probation, the new employee's service may be terminated by either party giving one day's notice or payment of one day's basic salary in lieu of notice.",
+    "2.3 After successful completion of the probation period, the employee shall be advised of his/her confirmation in writing.",
+    "2.4 In order to give a deserving employee the best chance to meet the minimum performance standards required for the job the probation period may be extended for further three (3) months period only.",
+    "2.5 During the probation period the employee shall not be entitled to any benefits other than his/her basic salary, and relevant allowances as applicable.",
+    "3.0 CONTRACT OF SERVICE",
+    "The employee shall sign a written contract of service stipulating his conditions of service.",
+    "4.0 NOTICE OF TERMINATION OF EMPLOYMENT",
+    "Except during the probation period, notice of termination of contract shall be given in writing, thirty (30) days in advance, or a sum equivalent to the basic salary for the period thereof shall be paid by either party in lieu of the said notice.",
+    "In all cases of termination, the Company will honour any entitlement due to the employee. The employee shall do the same to the employer.",
+    "5.0 SOCIAL SECURITY SCHEMES",
+    "NAPSA",
+    "All eligible employees shall be required to contribute towards the National Pension Scheme Authority (NAPSA) according to approved rates of contribution to the scheme."
+  ]
+}
+
+=== Page 7 ===
+{
+  "page_type": "text",
+  "continued_from_previous_page": false,
+  "tables": [],
+  "text_blocks": [
+    "6.0 PROMOTION",
+    "Promotion from one grade to another will be entirely at the discretion of Management. If a new post or vacancy has to be filled, the Company will in principle give priority to the promotion of an existing employee, over engagement of a new employee where in the opinion of the Company, an existing employee qualifies in all aspects to fill the vacancy. On being promoted to a higher grade, the employee shall get a basic salary/wage, which will not be less than what he or she is already earning.",
+    "7.0 DEMOTION",
+    "Demotion will only be applied where in the opinion of Management; an employee is incompetent in the current job. An employee will not be demoted to a grade or position lower than his previous substantive position. In communicating to the employee of his demotion, Management shall give reasons for doing so, to the employee and the Union.",
+    "8.0. TRAINING",
+    "The Company and the Union recognise training as important in the development of manpower so as to improve efficiency and increase productivity. The Company shall therefore endeavour to give training to deserving employees when need arises.",
+    "8.1 Study Leave",
+    "Study leave may be granted to an employee who:-",
+    "(a) Is nominated by the Company to attend a course or study.",
+    "(b) Undertakes the course at his own request with the approval of Management.",
+    "(c) While taking a recognised professional course approved by Management needs time off to prepare for examinations. This leave shall be limited to a maximum of 14 working days to prepare for examinations.",
+    "8.2 Study Advance",
+    "In cases falling under clause 8.1(b) an employee may be granted a study advance recoverable in six (6) months. This advance would be refundable on successful completion of the course as may be evidenced. The areas of assistance shall cover:",
+    "(a) Tuition fees",
+    "(b) Examination fees",
+    "8.3 Professional Membership Subscription",
+    "An employee who is registered with a recognised professional body relevant to his work shall have his membership subscription paid for by the Company. Payment of such subscription shall be limited to one professional body. More than one body may be considered at the discretion of Management."
+  ]
+}
+
+=== Page 8 ===
+{
+  "page_type": "text",
+  "continued_from_previous_page": false,
+  "tables": [],
+  "text_blocks": [
+    "8.4 Out Of Pocket Allowance",
+    "An employee who is on a Company sponsored training programme shall be paid an out of pocket allowance equivalent to 50% of the prevailing rates for subsistence allowance.",
+    "9.0 REPATRIATION BENEFITS",
+    "Only employees being discharged on medical grounds or dependants of a deceased employee shall be entitled to repatriation benefits to their place of origin within Zambia or in lieu a truck shall be provided.",
+    "10.0 MEDICAL DISCHARGE",
+    "An employee shall be discharged on medical grounds where the Company receives satisfactory medical evidence and recommendation by a Government certified medical practitioner/ Institution that the employee is unable, by reason of some infirmity of mind or body, of discharging the duties of his/her office or employment and that such infirmity is likely to be of long duration. An employee leaving service on medical grounds shall be entitled to full contract benefits.",
+    "11.0 DECEASED EMPLOYEE'S BENEFITS",
+    "The deceased employee's next of kin or their appointed representative shall continue receiving full salary for three months.",
+    "12.0 DEPLOYMENT OF EMPLOYEES",
+    "As a measure to raise organisational efficiency and effectiveness, Management shall have the discretion to deploy employees in different sections whenever need arises and especially in the event of re-organisation taking place.",
+    "13.0 ACCIDENT",
+    "All accidents occurring at the employee's place of work whether involving injury (minor or severe) or not, must immediately be reported by the employee to the immediate supervisor, who in turn should inform the appropriate authority. Injuries falling in the jurisdiction of workers Compensation Fund shall be reported by management to the said Fund for appropriate action.",
+    "14.0 PROTECTIVE CLOTHING & UNIFORMS",
+    "The Company shall from time to time provide suitable items of protective clothing and uniforms to employees according to the requirement of their jobs. All articles shall be used exclusively during working hours. Employees will be under obligation to wear such protective clothing and uniform as designated by the Company. New issues of items shall be made only on production of the old ones. The employee shall pay for replacement of such clothing/uniform damaged through wilful default of the employee. Protective clothing shall include raincoats, overalls, dustcoats, safety shoes and gum boots. Protective clothing will be issued every year while uniforms will be issued every six months. The Heads of Departments will use discretion for provision of uniform/protective clothing before the stated period whenever need arises.",
+    "15.0 GROUP LIFE ASSURANCE (GLA)",
+    "(a) The Company will maintain a policy (GLA) of insurance against the risk of employee's death or injury.",
+    "(b) The deceased employee's dependants shall be advanced (through a duly appointed Administrator of Estates) a sum equivalent to two (2) months of last basic pay within 4 weeks after death towards the upkeep of the deceased employee's family. However, such a sum shall be recoverable"
+  ]
+}
+
+=== Page 9 ===
+{
+  "page_type": "text",
+  "continued_from_previous_page": true,
+  "tables": [],
+  "text_blocks": [
+    "from the final payment of GLA or terminal payments due from the Company, whichever matures first.",
+    "16.0 CERTIFICATION OF SERVICE",
+    "Any employee leaving service of the Company shall be given a Certificate of Service stating the following:-",
+    "Name of employee Name of Employer",
+    "Date of Engagement Date of Separation",
+    "Nature of Employment NAPSA Social Security No.",
+    "NAPSA Account No.",
+    "17.0 BASIC PAY (WAGE/SALARY)",
+    "The monthly basic pay (wage/salary) shall be set and reviewed in accordance with the existing Company agreement procedures.",
+    "(a) Basic pay (wage/salary) shall mean the basic fixed hourly/monthly remuneration for the type of work upon which the employee is employed excluding overtime, premium payment or any other allowance.",
+    "(b) The employee will normally be paid his emoluments on 25th day of each month for salaried scales and the last day of the month for wage earners. If such a day falls on a Saturday or Public holiday, the employee will be paid on the day preceding that Saturday or holiday.",
+    "18.0 SALARY/WAGE ADJUSTMENT",
+    "Negotiations to review salaries, wages and other conditions of service will take place yearly before the budget or when ever it is necessary.",
+    "20.0 OVERTIME",
+    "Overtime shall be reduced to the minimum necessary to meet conditions prevailing at any time. All hours worked in excess of normal hours of work, regardless of station of such work being performed, shall be regarded as overtime and shall be paid as follows: -",
+    "20.1 Week and shift days",
+    "One and half (1^1/2) times salary/wage rate",
+    "20.2 Sundays, days off and paid public holidays",
+    "Two (2) times the salary/wage rate.",
+    "21.0 JOB EVALUATION",
+    "It is agreed that job evaluation shall be carried out annually a means of evaluating the employee's performance as and when deemed necessary as a means for constantly monitoring the content of each job and assigning commensurate remuneration of such jobs.",
+    "22.0 ACTING ALLOWANCE",
+    "When an employee is required to perform temporarily a job which is in a higher grade, he/she will receive a written appointment letter to the acting position and an acting allowance equal to the difference between his/her normal rate and the rate he/she would be entitled to on substantive promotion. For administrative purposes, the acting allowance shall become payable when an employee acts for a minimum of 22 working days (salaried staff) or 26 days (wage earners)."
+  ]
+}
+
+=== Page 10 ===
+{
+  "page_type": "text",
+  "continued_from_previous_page": false,
+  "tables": [],
+  "text_blocks": [
+    "Where an employee is acting with a view to promotion, the employee will enjoy all cash incentives and conditions of service applicable to the position in which he/she is acting.",
+    "23.0 SHIFT/NIGHT ALLOWANCE",
+    "Employees engaged in shift work will be paid shift/night allowances provided such occupation occurs between 1630 hours and 0600 hours. The allowance shall be 50% of one's basic pay pro-rata on a daily basis.",
+    "24.0 HOURS OF WORK",
+    "Hours of work for all employees shall not exceed (8) hours per day or a total of forty-five (45) hours in any one-week.",
+    "25.0 LEAVE ENTITLEMENT",
+    "An employee in service shall accrue two and half (2^1/2) days per month or thirty days per annum as leave entitlement.",
+    "25.1 Leave Days Accumulation Limit",
+    "The maximum number of leave days an employee can accrue shall be limited to ninety (90) days.",
+    "25.2 Other Leave Conditions",
+    "(a) Leave shall only be taken subject to approval of the Managing Director or his appointees, amongst Heads of Departments and may under no circumstances exceed the accrued leave unless the Managing Director grants unpaid leave to the employee in writing.",
+    "(b) Leave days may be commuted for cash only when an employee proceeds on leave of not less than thirty (30) days in a financial years at intervals of one (1) year, provided an employee leaves a balance of five (5) days at any given time.",
+    "(c) An employee recalled from vocation leave or denied leave may commute for cash the remaining accrued leave days.",
+    "(d) When an employee commutes leave days for cash other than when proceeding on terminal leave, the commutation payment shall be calculated at the full rate of entitlement on the first day of his leave.",
+    "(e) An employee may give notice of termination of employment whilst on leave and his/her services would be terminated on the last day of notice period so prescribed, provided that the company may reduce his period in special circumstances.",
+    "(f) Under normal circumstances, an employee will be required to give at least two weeks notice of his/her intention to proceed on leave.",
+    "(g) An employee who terminates his/her employment or whose employment is terminated by the Company for any cause whatsoever, shall be paid in cash the equivalent of any leave days which he/she may be entitled to up to the date of such termination.",
+    "26.0 UNPAID LEAVE",
+    "Leave without pay may be granted very sparingly and only for exceptional, domestic or compassionate reasons."
+  ]
+}
+
+=== Page 11 ===
+{
+  "page_type": "text",
+  "continued_from_previous_page": false,
+  "tables": [],
+  "text_blocks": [
+    "27.0 SICK LEAVE",
+    "Subject to the provisions of section 54(2) of the Employment Act, the Company shall grant sick leave to an employee rendered incapable of performing his/her duties as a result of illness, accident or other incapacity, provided the employee produces a medical report to that effect. This Clause shall not apply to any sickness or accident, which is covered by the relevant provisions of the Workers Compensation Act. This entitlement is limited to one hundred and twenty (120) days with full pay and thereafter a further one hundred and twenty (120) days at half pay in any 12 months of continuous employment.",
+    "Upon fulfilment of the above Clause, the Company at its discretion may:",
+    "(a) Grant additional period of unpaid leave.",
+    "(b) Terminate the contract of employment with the employee.",
+    "27.1 Sick Attendance Leave",
+    "An employee shall be granted leave of absence without loss of pay to enable her/him nurse a sick child/spouse who has been hospitalised and due to the nature of illness the child/spouse requires special attention, provided the employee produces a certificate/letter from a medical institution recommending that the leave be granted.",
+    "27.2 Such leave shall be as per written requirement by a Government certified medical practitioner or Institution.",
+    "28.0 MATERNITY LEAVE",
+    "Female employees who have completed at least twelve 12 (months) service with the Company shall be entitled to ninety (90) calendar days paid maternity leave and the employee may take a further paid leave from the accrued days. The employee shall only qualify for paid maternity leave at intervals of two years.",
+    "29.0 COMPASSIONATE LEAVE",
+    "Request for compassionate leave shall receive sympathetic consideration in the following circumstances:",
+    "(a) Death of spouse, mother, father, child, sister or brother. Period for such leave shall be at least seven (7) days for a funeral held in and around the working station and nine (9) working days for a funeral outside working station. Extra days shall only be granted at Management's discretion.",
+    "(b) Any other reason will be at Management's discretion.",
+    "Compassionate leave shall not be recoverable from the employee's accrued leave days.",
+    "30.0 ACQUIRING ADVANCE TO PAY HOUSE RENTALS",
+    "Employees will be entitled to an advance equivalent to one month's basic salary to pay for house rentals. The advance shall be recovered in three equal instalments.",
+    "31.0 EMERGENCY CASH LOANS",
+    "Emergency cash loan of up to one month's basic salary/wage will be given at Management discretion. Repayment period will be up to four months without interest."
+  ]
+}
+
+=== Page 12 ===
+{
+  "page_type": "text",
+  "continued_from_previous_page": false,
+  "tables": [],
+  "text_blocks": [
+    "32.0 MID MONTH ADVANCE",
+    "The Company shall on request by the Employee, advance up to 25% of ones basic pay to be recovered from monthly wage.",
+    "33.0 UPSET ALLOWANCE",
+    "Employees transferred by the Company from one working station to another, shall be paid an upset allowance equivalent to one months basic pay.",
+    "34.0 TOOL ALLOWANCE",
+    "Any skilled worker engaged in an occupation requiring the use of hand tools shall be paid a tool allowance of K50000 per month in consideration of using his/her own hand tools, provided that the allowance will be paid only in respect of days when the tools were used.",
+    "35.0 EDUCATION ALLOWANCE",
+    "(a) The Company shall pay K75000.00 per child per term up to grade twelve(12) to employees as an allowance to assist them in:-",
+    "(i) Purchase of school accessories",
+    "(ii) School Fees",
+    "(iii) Examination Fees etc.",
+    "for up to four (4) biological children falling under the age of twenty-one (21) years.",
+    "(b) An employee shall be required to furnish Management with proof of attendance from the school attended by each child.",
+    "36.0 TELEPHONE EXPENSES ALLOWANCES",
+    "The Company shall meet bills incurred on cell phones of employees in specific grades and rates. (See Appendix C). This is only applicable to those employees who are entitled to this facility as contained in their contract.",
+    "37.0 FUNERAL GRANT",
+    "37.1 Deceased Employee",
+    "The Company will pay K1.2m as a funeral grant to the next of kin or other appointed member of the family of deceased employee. The grant shall be used for purchase of coffin and food etc...",
+    "37.2 Employees Dependants",
+    "The company will assist the employee with a grant of K800000.00 during the funeral of a registered dependant. Documentary evidence of death is required.",
+    "37.3 Employees Parents",
+    "The company will assist the employee with a grant of K800000.00 during the funeral of a registered parent. Documentary evidence of death is required.",
+    "38.0 MEDICAL FACILITY",
+    "The Company shall meet medical bills for its employees through the UTH high cost medical scheme for all employees only and for family members assistance will be rendered as follows:",
+    "(a) Scales 2-6 a refund of 50% of the total cost of medication.",
+    "(b) Scales 7-18 a refund of 30% of the total cost."
+  ]
+}
+
+=== Page 13 ===
+{
+  "page_type": "text",
+  "continued_from_previous_page": false,
+  "tables": [],
+  "text_blocks": [
+    "39.0. PUBLIC HOLIDAYS",
+    "The following days shall be observed as paid Public Holidays subject to such declaration by Cabinet Office.",
+    "- New Year's Day",
+    "- Youth Day",
+    "- Women's Day",
+    "- Good Friday",
+    "- Holy Saturday",
+    "- Easter Monday",
+    "- Labour Day (1st May)",
+    "- African Freedom Day (25th May)",
+    "- Heroes Day (the first Monday in July)",
+    "- Unity Day (the day following the first Monday in July)",
+    "- Farmers Day",
+    "- Independence Day (24th October)",
+    "- Christmas Day (25th December)",
+    "The above holidays shall however not apply to personnel in Security Section.",
+    "40.0 SUBSISTENCE AND LUNCH ALLOWANCE",
+    "This will cater for all local trips.",
+    "40.1 Per Diem will be as per rates shown in Appendix C.",
+    "40.2 Lunch allowance will be given to an employee who undertakes duties outside his/her normal station where no overnight stay is involved. Lunch Allowance will only apply when an employee is outside station for more than six hours and outside the radius of ten (10) kilometres",
+    "40.3 Reimbursement will not cover alcoholic beverages.",
+    "41.0 STAFF CANTEEN",
+    "(a) All employees shall be entitled to take meals from the staff canteen at Head Office. For each meal the employee shall pay thirty percent (30%) of the cost of the meal while the Company shall pay seventy percent (70%)thereof.",
+    "(b) Employees taking meals in the staff canteen will be required to abide by regulations governing the canteen.",
+    "42.0 TRAVEL EXPENSES",
+    "As per standard rates shown in Appendix C.",
+    "43.0 MILK QUOTA",
+    "The Company will provide a packet of milk per day to those workers exposed to toxic chemicals in the course of their duties. The milk shall be taken on the company premises.",
+    "44.0 BONUSES",
+    "44.1 Profitability Bonus",
+    "Profitability bonus will be paid to employees subject to the Company's performance and with approval of the Board.",
+    "44.2 Christmas Bonus",
+    "Christmas bonus shall be paid to employees every December, depending on the liquidity position of the Company.",
+    "12"
+  ]
+}
+
+=== Page 14 ===
+{
+  "page_type": "text",
+  "continued_from_previous_page": false,
+  "tables": [],
+  "text_blocks": [
+    "45.0 BENEFITS ON CHANGE OR TRANSFER OF COMPANY",
+    "In the event of the Company winding up business or transfer to new ownership, the benefits of the employees shall be as provided under the relevant provisions of the laws of Zambia and shall be in consultation with the Union.",
+    "46.0 MARRIAGE, BIRTH AND DEATHS",
+    "Notification to Management of marriage, birth and deaths by employees affected, should be done promptly so that records of the employees can adjusted.",
+    "47.0 SUSPENSION FROM DUTY",
+    "An employee suspected to have committed a disciplinary offence may be suspended with or without pay, or with part only of their normal pay. When an employee is suspended without pay pending investigations and finally found not guilty, he shall be paid the salary he has lost for the days whilst on suspension.",
+    "The Company shall undertake to investigate cases within the shortest possible time from the date of suspension.",
+    "48.0 VALIDITY OF WARNING LETTERS",
+    "Warning letters shall remain effective for a maximum of six months after which they shall expire.",
+    "An employee shall have the right to reply in writing to the warning letter issued to him when he feels he wants to explain the circumstances involved in the whole matter. The Company in writing shall withdraw any warning letter successfully contested.",
+    "49.0 REGISTRATION OF DEPENDANTS",
+    "Employees shall be obliged to register their dependants with the Company. In addition to this, both parties agree that the employer shall reserve the right to seek from the employee proof of kinship of dependants.",
+    "50.0 MOTHER'S DAY",
+    "Female employees may take one day off duty in each month without necessarily having to produce a medical certificate for the absence.",
+    "51.0 GRATUITY",
+    "Employees will be entitled to a gratuity at the end of each completed year in service. Gratuity will be paid at 25% of annual gross basic salary."
+  ]
+}
+
+=== Page 15 ===
+{
+  "page_type": "mixed",
+  "continued_from_previous_page": false,
+  "tables": [],
+  "text_blocks": [
+    "APPENDIX A",
+    "ZAMBIA SEED COMPANY LIMITED",
+    "DISCIPLINARY POLICY",
+    "1.0 OBJECTIVE OF THE DISCIPLINARY POLICY",
+    "1.1 To provide a framework within which natural self-discipline can evolve and operate.",
+    "1.2 To ensure that officials who administer discipline take prompt action against offenders with confidence.",
+    "1.3 To ensure overall uniformity within the Company in all disciplinary matters. The achievement of these objectives depends on the following:",
+    "1.3.1 Formulation of standard rules and making employees aware of these rules, through their representatives or workers' committee.",
+    "1.3.2 Making employees aware of the action the Company may take in the event of any such rules being contravened.",
+    "1.3.3 Formulation of standard guide to ensure consistency of penalties in all Departments and Sections.",
+    "1.3.4 Instructions to all new employees at all levels regarding what is expected of them. This should include an induction programme.",
+    "1.3.5 Careful investigation in each case before disciplinary action is taken.",
+    "1.3.6 Prompt application of appropriate disciplinary action.",
+    "1.3.7 Provision of appeal procedure.",
+    "2.0 FORMS OF DISCIPLINARY ACTIONS",
+    "Disciplinary Action must be applied in three ways:",
+    "2.1 Educational Action",
+    "A subordinate may be doing a wrong thing in ignorance, he should be taught or made aware of the correct procedure, method or regulation(s).",
+    "2.2 Corrective Action",
+    "The application of penalties e.g. warning, reprimand is designed to correct the \"wrong doers\"",
+    "2.3. Punitive Action",
+    "When educational and corrective actions are ineffective, then punishment must be considered.",
+    "3.0 AUTHORITY FOR DISCIPLINARY ACTION",
+    "A fair disciplinary action shall always be based on conditions under which an employee works which derive mainly from:",
+    "3.1 The contract of employment",
+    "3.2 Agreement negotiated by the Company with the Union.",
+    "14"
+  ]
+}
+
+=== Page 16 ===
+{
+  "page_type": "mixed",
+  "continued_from_previous_page": false,
+  "tables": [
+    {
+      "title": null,
+      "headers": ["", ""],
+      "rows": [
+        ["3.3", "Any internal departmental rules and regulations."],
+        ["3.4", "Regulations published under Industrial Legislation."],
+        ["3.5", "Common Law (civil & criminal)."]
+      ]
+    }
+  ],
+  "text_blocks": [
+    "4.0 DISCIPLINARY PROCESS",
+    "Administration of discipline is the responsibility of the Supervisor concerned in consultation with administration.",
+    "A detailed complaint form/charge sheet must be completed in triplicate by the officer administering discipline, and distributed as follows:",
+    "• Copy to Personnel & Administration Officer",
+    "• Copy to Union Official for transmission to Union Branch Secretary.",
+    "• Copy to the Offender.",
+    "4.1 The offender and the Union Official must be informed of the action taken before the matter is forwarded to the Disciplinary Committee which shall examine the facts before it, determine and make recommendations to Management as to which disciplinary action is to be meted out to the offender and that the offender is given a time allowance (maximum 48 hours) to exculpate himself/herself including being summoned personally to the Committee for questioning.",
+    "4.2 A Supervisor should take any of the following actions when an offence has been committed or reported:-",
+    "5.0 CONDUCT OF INVESTIGATIONS",
+    "5.1 When a case is being investigated, all statements by the complainant accused and witness must be recorded in writing.",
+    "5.2 Both the complainant and the accused should be given the opportunity to call for witness without interference so that the full facts and circumstances will be advised in as fair a manner as reasonably possible.",
+    "6.0 DISCIPLINARY COMMITTEE",
+    "6.1 Composition",
+    "The Disciplinary Committee shall be composed at least the follow;-",
+    "Three Heads of Departments",
+    "or",
+    "Two Heads of Departments plus one non-management employee",
+    "or",
+    "One Head of Department plus two non-management employees",
+    "The Head of Department of the accused is not eligible to sit on the committee.",
+    "6.2 The Disciplinary Committee shall be appointed by Administration."
+  ]
+}
+
+=== Page 17 ===
+{
+  "page_type": "text",
+  "continued_from_previous_page": false,
+  "tables": [],
+  "text_blocks": [
+    "6.3 The Committee members shall choose the Chairman and Secretary among themselves.",
+    "7.0 NOTICE OF HEARING",
+    "Administration will set a date, time and venue for the Disciplinary Committee hearing in consultation with the committee members. Thereafter the accused employee will be summoned to appear before the committee.",
+    "8.0 DISCIPLINARY COMMITTEE MEETINGS",
+    "8.1 The Disciplinary Committee shall not determine case according to the majority vote.",
+    "8.2 Witnesses shall comprise of the Charging officer, or any Officer who carried out investigations on the case or any other person in possession of facts relevant to the charge against the accused.",
+    "8.3 Any Employee who is charged by the company shall be compelled to appear before the Committee and give evidence unless it is self-incriminatory.",
+    "8.4 The accused has the right to be represented by the Union Official.",
+    "9.0 DISCIPLINARY COMMITTEE PROCEDURE",
+    "Once a disciplinary charge has been raised against an employee in writing, Personnel & Administration Officer will ensure that all relevant documentation is undertaken such as:-",
+    "9.1 Details of the offence are properly documented on the charge sheet.",
+    "9.2 Written statements are taken from witnesses and the accused.",
+    "9.3 Documentary evidence is at hand and circulated to members of the Disciplinary Committee before the date of hearing.",
+    "9.4 The Committee should meet for a pre-hearing meeting to acquaint themselves of the details of the case.",
+    "9.5 The committee shall examine and discuss the case presented to it and cross examine the accused person for the purpose of establishing whether or not he is in breach of the code.",
+    "9.6 The committee shall decide whether the accused is guilty or not and make appropriate report and recommend action to the Personnel & Administration. In so doing the Committee must act judicially when considering the case and may, depending on the evidence addressed, consider substituting a charge or penalty as the committee may appropriately decide.",
+    "10.0 TAKING DISCIPLINARY ACTION",
+    "10.1 The Personnel & Administration will communicate to the accused employee the verdict of the disciplinary committee and the disciplinary action (to be ) taken.",
+    "10.2 In cases of summary dismissal, the Labour Office must be informed in writing and copy to local Union office within four days of such dismissal. The report should indicate the circumstances leading to and the reasons for the dismissal.",
+    "10.3 Management shall be at liberty to initiate or take any disciplinary action against any employee who is facing criminal proceedings in accordance with"
+  ]
+}
+
+=== Page 18 ===
+{
+  "page_type": "text",
+  "continued_from_previous_page": false,
+  "tables": [],
+  "text_blocks": [
+    "the company rules and regulations. The determination of the criminal proceedings shall have no bearing whatsoever on any case of an employee who contravenes the code of conduct of the company and the company reserves the right to take appropriate disciplinary action in accordance with company rules and regulations.",
+    "10.4 Where an employee is acquitted by a court of law, such an acquittal shall not affect, nor have bearing on any disciplinary action taken against the employee by the company.",
+    "11.0 APPEALS COMMITTEE",
+    "11.1 In order to uphold the rules of natural justice and fair play the accused shall appeal to the Chief Executive.",
+    "11.2 The Chief Executive shall hear appeals brought to his/her attention by the aggrieved part from the Disciplinary Committee.",
+    "11.3 The Chief Executive shall determine the appeal on the basis of all facts available and any new evidence that the Chief Executive may allow to be put before it.",
+    "12.0 APPEALS PROCEDURE",
+    "12.1 An employee aggrieved by any disciplinary action taken against him has the right to appeal within 10 calendar days. Failure to appeal within this period shall render the appeal null and void.",
+    "12.2 Out of time appeals shall only be considered when there is a reasonable excuse for the delay.",
+    "12.3 The Chief Executive shall have the right to review the decision taken by the Disciplinary Committee by either confirming or over turning the decision, reducing or increasing the penalty.",
+    "12.4 Where an employee has appealed but simultaneously commenced legal action against the company in any court of law or tribunal such an appeal will automatically lapse.",
+    "12.5 An appeal lodged through a third party will not be accepted.",
+    "13.0 GRIEVANCE PROCEDURE",
+    "The following are the various steps that can be used to regulate industrial dispute.",
+    "Step 1",
+    "An employee wishing to raise any matter in which he is directly involved shall in the first place discuss the matter with his immediate Supervisor.",
+    "Step 2",
+    "If the matter is not resolved within two days, the employee with the knowledge of his immediate Supervisor will discuss it with the Section head accompanied by a Union Official. If not solved the matter should be reported to the Personnel & Administration Officer.",
+    "Step 3",
+    "Failing an agreement, the employee accompanied by the Union Official will discuss the matter further with the Head of Department and Administration. This should be within four (4) days."
+  ]
+}
+
+=== Page 19 ===
+{
+  "page_type": "text",
+  "continued_from_previous_page": false,
+  "tables": [],
+  "text_blocks": [
+    "Step 4",
+    "If the matter is not settled at this stage in time, Administration will arrange for a meeting between Local Union Representative and the Managing Director together with his nominees. This should be as soon as both teams are ready (i.e. they should agree when they should meet).",
+    "Step 5",
+    "If no agreement is reached during the discussion between the Local Union officials and the Managing Director and his team, the matter is referred to NUCIW (HQ) and a meeting arranged with the Managing Director and his team. (The period should be arranged by the parties involved, but this should not take more than one month).",
+    "Step 6",
+    "If no agreement is reached at this point, a dispute is declared by the aggrieved e.g. Union representing worker(s) or management and Provisions of the industrial and Labour Relations Act, Part IX shall apply.",
+    "14.0 OFFENCES AND PENALTIES",
+    "The Union acknowledges that it is the function of the company to maintain order, discipline and efficiency and also to discharge, suspend or otherwise penalise employees for improper conduct in accordance with the agreed disciplinary code.",
+    "Offences Warranting Summary Dismissal",
+    "14.1 Being drunk at work as evidenced.",
+    "14.2 Forgery as evidenced.",
+    "14.3 Theft or leaving company premises with the article belonging to the company without a signed authorised note by an authorised company official. The authorised company officials in connection with Clause 5.3 shall be:",
+    "* The Heads of departments",
+    "* Personnel & Administration Officer",
+    "* Regional Sales Manager and Technical Seed Manager",
+    "14.4 Being convicted in a Court of law and sentenced to a period of not less than one month's imprisonment without option of a fine.",
+    "14.5 Assaulting a fellow worker as evidenced.",
+    "14.6 Being involved in a riot either within the premises of the company or the vicinity of the company.",
+    "14.7 Wilfully damaging or sabotaging company's property or stoning company belongings or any member of the company staff or any car, either inside or in the vicinity of the company premises.",
+    "14.8 Fraud as evidenced.",
+    "14.9 Issuing press statements about the company and its activities without the consent of the Managing Director as evidenced, divulging matters relating to the company to any member of staff or to an outsider, except in the line of duty."
+  ]
+}
+
+=== Page 20 ===
+{
+  "page_type": "table",
+  "continued_from_previous_page": true,
+  "tables": [
+    {
+      "title": null,
+      "headers": ["", ""],
+      "rows": [
+        ["14.10", "Fraud, bribery or corruption as evidenced."],
+        ["14.11", "Fighting within the premises or in the vicinity of the company."],
+        ["14.12", "Misappropriating company funds as evidenced."],
+        ["14.13", "Loss of official money through carelessness or negligence."],
+        ["14.14", "Dishonest conduct as evidenced.\nPersons inclined to cheat, deceive, tell lies, steal, etc intention to deceive or mislead authority."],
+        ["14.15", "Drinking alcohol/illicit drugs on duty or within company premises and vicinity."],
+        ["14.16", "Inciting or taking part in an illegal strike."],
+        ["14.17", "Refusing to be searched or running away or using improper exit point to avoid being searched."],
+        ["14.18", "Driver's failure to check oil or water in the company motor vehicle resulting in damage to the engine."]
+      ]
+    }
+  ],
+  "text_blocks": []
+}
+
+=== Page 21 ===
+{
+  "page_type": "table",
+  "continued_from_previous_page": false,
+  "tables": [
+    {
+      "title": "SCHEDULE OF OFFENCES AND PENALTIES",
+      "headers": ["Offence", "1st Breach", "2nd Breach", "3rd Breach"],
+      "rows": [
+        ["1. Three Written Warnings for Various Offences within a Period of Twelve months", "Discharge", "", ""],
+        ["2. Absenteeism for a period of less than five days", "Written warning and reprimand", "Loss of pay up to seven (7) days", "Discharge"],
+        ["3. Time-Keeping Late for work four times a month", "Written warning", "Final warning", "Discharge"],
+        ["4. Non Compliance with company's safety regulations", "Final warning", "Discharge", "-"],
+        ["5. Misconduct and Insubordination", "Written warning and reprimand", "Discharge", ""],
+        ["6. Abandonment of Work Post Without Permission", "Written Warning", "Seven days suspension without pay", "Discharge"],
+        ["7. Failure to Follow Legitimate Instructions or Execute a Determined task", "Written warning and reprimand", "Seven days suspension without pay", "Discharge"],
+        ["8. Negligence at Work", "Written Warning", "Two (2) days suspension without pay and final warning", "Discharge"],
+        ["9. Disturbing other Workers", "Written Warning", "Within six month of first warning six (6) days suspension without pay and final warning", "Discharge"],
+        ["9. Threatening a Fellow Worker on Company Premises and/or Threatening a Fellow Worker Outside Company Premises on Account of His Official Duties", "Written Warning", "Suspension for seven (7) days without pay", "Discharge or dismissal"],
+        ["10. Failure to Wear Protective Clothing or Uniforms", "Written Warning", "Five (5) days suspension without pay", "Discharge"],
+        ["11. Loss or damage of company property through negligence", "Written warning and surcharge", "Surcharge (Extra punishment in form of fine)", "Discharge"],
+        ["12. Incompetence", "Written Warning", "Final Warning/Demotion", "Discharge"],
+        ["13. Failure to follow laid down Company procedures", "Written warning and reprimand", "Suspension for seven (7) days without pay", "Discharge"],
+        ["14. Careless driving leading to damage of company vehicle", "Written warning", "Written warning and 50% surcharge", "Written warning and 100% surcharge"],
+        ["15. Misuse of company transport", "Written warning", "Suspension for seven (7) days without pay", "Discharge"]
+      ]
+    }
+  ],
+  "text_blocks": []
+}
+
+=== Page 22 ===
+{
+  "page_type": "mixed",
+  "continued_from_previous_page": true,
+  "tables": [
+    {
+      "title": null,
+      "headers": ["Offence", "1st offence", "2nd offence", "3rd offence"],
+      "rows": [
+        ["Absenteeism for a period of Less than five (5) days.", "Written warning and reprimand.", "Loss of pay up to seven (7) days", "Discharge or dismissal."],
+        ["Time Keeping", "", "", ""],
+        ["Employees reporting for work late four times without permission and without justification within one calendar month will receive a written warning. If any employee received three written warnings for late coming within six months period, he will be given a final warning and a further offence will result in discharge.", "", "", ""],
+        ["Non-compliance with the Company's Safety Regulations", "Final warning", "Discharge or Dismissal", ""],
+        ["Misconduct and Insubordination", "Written warning and reprimand", "Discharge or Dismissal", ""],
+        ["Abandonment of Work Post Without Permission", "Written warning", "Seven (7) days' suspension without pay", "Discharge or Dismissal"],
+        ["Failure to Follow Legitimate Instructions or Execute a Determined Task", "Written warning and reprimand", "Suspension for seven (7) days without pay", "Discharge or Dismissal"],
+        ["Negligence at Work", "Written warning.", "Two (2) days suspension without pay and final warning", "Within twelve (12) months of first warning and suspension, discharge or dismissal"],
+        ["Disturbing Other Workers", "Written warning.", "", ""]
+      ]
+    }
+  ],
+  "text_blocks": [
+    "OFFENCES WARRANTING SUCCESSIVE WARNING, SUSPENSION, EVENTUAL DISCHARGE OR EVENTUAL DISMISSAL",
+    "15.1 Three Written Warnings for Various Offences within a Period of Twelve Months",
+    "The employee will be discharged.",
+    "Discharge in this context will mean to dismiss an employee without giving detailed reasons for doing so.",
+    "Five days continuous absence without giving reasonable explanation will result in an employee's dismissal from the service of the company deemed deserter."
+  ]
+}
+
+=== Page 23 ===
+{
+  "page_type": "table",
+  "continued_from_previous_page": true,
+  "tables": [
+    {
+      "title": null,
+      "headers": ["Offence", "1st offence", "2nd offence", "3rd offence"],
+      "rows": [
+        ["2nd offence:", "Within six (6) months of first warning - six (6) days suspension without pay and final warning.", "", ""],
+        ["3rd offence:", "Discharge or dismissal.", "", ""],
+        ["15.10 Threatening a Fellow Worker on Company Premises and/or Threatening a Fellow Worker Outside Company Premises on Account of His Official Duties", "", "", ""],
+        ["1st offence:", "Written warning", "", ""],
+        ["2nd offence:", "Suspension for seven (7) days without pay", "", ""],
+        ["3rd offence:", "Discharge or Dismissal", "", ""],
+        ["15.11 Failure to Wear Protective Clothing or Uniforms", "", "", ""],
+        ["1st offence:", "Written warning", "", ""],
+        ["2nd offence:", "Five (5) days suspension without pay", "", ""],
+        ["3rd offence:", "Discharge", "", ""],
+        ["15.12 Loss or Damage of Company Property Through Negligence", "", "", ""],
+        ["1st offence:", "Written warning and surcharge.", "", ""],
+        ["2nd offence:", "Surcharge (extra punishment in form of fine or payment)", "", ""],
+        ["3rd offence:", "Discharge", "", ""],
+        ["15.13 Incompetence", "", "", ""],
+        ["1st offence:", "Written warning", "", ""],
+        ["2nd offence:", "Final warning", "", ""],
+        ["3rd offence:", "Demotion", "", ""],
+        ["4th offence:", "Discharge", "", ""],
+        ["15.14 Failure to Follow Company Laid Down Procedures", "", "", ""],
+        ["1st offence:", "Written warning and reprimand", "", ""],
+        ["2nd offence:", "Suspension for seven (7) days without pay", "", ""],
+        ["3rd offence:", "Discharge or Dismissal", "", ""],
+        ["15.15 Careless Driving Leading to Damage of Company Vehicle", "", "", ""],
+        ["1st offence:", "Written warning.", "", ""],
+        ["2nd offence:", "Written warning and 50% surcharge for repairs/replacement of damaged parts.", "", ""],
+        ["3rd offence:", "Written warning and 100% surcharge for repairs/replacement of damaged parts.", "", ""],
+        ["4th offence:", "Discharge or Dismissal", "", ""],
+        ["15.16 Misuse of Company Transport", "", "", ""],
+        ["1st offence:", "Written warning", "", ""],
+        ["2nd offence:", "Suspension for seven (7) days without pay", "", ""],
+        ["3rd offence:", "Discharge or dismissal", "", ""]
+      ]
+    }
+  ],
+  "text_blocks": []
+}
+
+=== Page 24 ===
+{
+  "page_type": "table",
+  "continued_from_previous_page": false,
+  "tables": [
+    {
+      "title": "ZAMBIA SEED COMPANY LIMITED",
+      "headers": [
+        "GRADE",
+        "JOB TITLE",
+        "SALARIES",
+        "",
+        "",
+        "",
+        "MEDICAL",
+        "UPSET ALLOWANCE",
+        "EDUCATION ALLOWANC",
+        "LOCAL SUBSISTENCE",
+        "FOREIGN SUBSISTENCE (USD$)",
+        "SPONSORED RATE",
+        "LOCAL"
+      ],
+      "rows": [
+        ["", "", "CURRENT", "NEW", "", "", "", "", "", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW
+
+--- RETRY ---
+
+```json
+{
+  "page_type": "table",
+  "continued_from_previous_page": false,
+  "tables": [
+    {
+      "title": "ZAMBIA SEED COMPANY LIMITED REVISED CONDITIONS OF SERVICE FOR UNIONISED EMPLOYEES EFFECTIVE 1ST APRIL 2009",
+      "headers": [
+        "GRADE",
+        "JOB TITLE",
+        "SALARIES",
+        "",
+        "MEDICAL",
+        "UPSET ALLOWANCE",
+        "EDUCATION ALLOWANCE",
+        "LOCAL SUBSISTENCE",
+        "FOREIGN SUBSISTENCE (USD$)",
+        "SPONSORED RATE",
+        "LOCAL"
+      ],
+      "rows": [
+        ["", "", "CURRENT", "NEW", "", "", "", "", "", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW"],
+        ["", "", "K", "K", "NOTCH", "CURRENT", "NEW", "CURRENT", "NEW", "RURAL", "URBAN", "RURAL", "URBAN", "GRP A", "GRP B", "GRP A", "GRP B", "GRP A", "GRP B", "CURRENT", "NEW"],
+        ["ZUS 1", "", "7,705,000", "8,860,000", "(8)", "", "", "", "", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "", ""],
+        ["", "", "7,245,000", "8,331,000", "(7)", "Full cost or", "Full cost or", "100%", "100%", "120,000", "170,000", "200,000", "250,000", "200", "150", "230", "200", "30", "20", "40", "30"],
+        ["", "Senior Accountant", "7,245,000", "8,331,000", "(7)", "50% of", "50% of", "65%", "65%", "120,000", "170,000", "200,000", "250,000", "200", "150", "230", "200", "30", "20", "40", "30"],
+        ["", "Sales Manager - Veg", "6,785,000", "7,802,000", "(6)", "Basic Pay", "Basic Pay", "of Cost", "of Cost", "35,000", "35,000", "40,000", "50,000", "", "", "", "", "", "", "50%", "50%"],
+        ["", "", "6,325,000", "7,273,000", "(5)", "Annual Salary", "Annual Salary", "", "", "Lunch", "Lunch", "Lunch", "Lunch", "", "", "", "", "", "", "of DSA", "of Lunch"],
+        ["", "", "5,865,000", "6,744,000", "(4)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "Allowance"],
+        ["", "", "5,405,000", "6,215,000", "(3)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "", "4,945,000", "5,686,000", "(2)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "", "4,485,000", "5,157,000", "(1)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "NOTCH-GAP", "4,650,000", "529,000", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["ZUS 2", "Research Officer", "6,882,500", "7,333,000", "(8)", "50%", "50%", "100%", "100%", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "", ""],
+        ["", "Processing and Storage", "5,580,000", "6,871,000", "(7)", "of cost", "of cost", "Basic Pay", "Basic Pay", "110,000", "150,000", "200,000", "250,000", "200", "150", "230", "200", "30", "20", "40", "30"],
+        ["", "Seed Technologist", "5,677,500", "6,409,000", "(6)", "+ Family", "+ Family", "of Cost", "of Cost", "31,000", "31,000", "40,000", "50,000", "", "", "", "", "", "", "50%", "50%"],
+        ["", "Stores Controller", "5,775,000", "5,947,000", "(5)", "", "", "", "", "Lunch", "Lunch", "Lunch", "Lunch", "", "", "", "", "", "", "of DSA", "of Lunch"],
+        ["", "Regional Sales Manager", "4,772,500", "5,485,000", "(4)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "Allowance"],
+        ["", "Technical Seed Manager", "4,570,000", "5,023,000", "(3)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "", "3,987,500", "4,561,000", "(2)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "", "3,365,000", "4,069,000", "(1)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "NOTCH-GAP", "4,022,500", "462,000", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["ZUS 3", "Maintenance Officer", "5,290,000", "6,078,000", "(8)", "50%", "50%", "100%", "100%", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "", ""],
+        ["", "Secretary to MD", "4,945,000", "5,692,000", "(7)", "of cost", "of cost", "Basic Pay", "Basic Pay", "100,000", "140,000", "200,000", "250,000", "165", "125", "230", "200", "30", "20", "40", "30"],
+        ["", "Assistant Accountant", "4,600,000", "5,286,000", "(6)", "+ Family", "+ Family", "of Cost", "of Cost", "", "", "", "", "", "", "", "", "", "", "50%", "50%"],
+        ["", "Research Assistant", "4,255,000", "4,890,000", "(5)", "", "", "", "", "Lunch", "Lunch", "Lunch", "Lunch", "", "", "", "", "", "", "of DSA", "of Lunch"],
+        ["", "Marketing Assistant", "3,910,000", "4,494,000", "(4)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "Allowance"],
+        ["", "Personnel & Admin. Officer", "3,665,000", "4,098,000", "(3)", "", "", "", "", "28,000", "28,000", "40,000", "50,000", "", "", "", "", "", "", "", ""],
+        ["", "", "3,220,000", "3,702,000", "(2)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "", "2,875,000", "3,306,000", "(1)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "NOTCH-GAP", "3,450,000", "396,000", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["ZUS 4", "IT Supervisor", "4,312,500", "4,985,000", "(3)", "50%", "50%", "100%", "100%", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "", ""],
+        ["", "", "4,025,000", "4,625,000", "(7)", "of cost", "of cost", "Basic Pay", "Basic Pay", "90,000", "126,000", "170,000", "200,000", "165", "125", "200", "170", "30", "20", "30", "20"],
+        ["", "", "3,737,500", "4,295,000", "(6)", "+ Family", "+ Family", "of Cost", "of Cost", "", "", "", "", "", "", "", "", "", "", "50%", "50%"],
+        ["", "", "3,450,000", "3,965,000", "(5)", "", "", "", "", "Lunch", "Lunch", "Lunch", "Lunch", "", "", "", "", "", "", "of DSA", "of Lunch"],
+        ["", "", "3,162,500", "3,635,000", "(4)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "Allowance"],
+        ["", "", "2,875,000", "3,305,000", "(3)", "", "", "", "", "20,000", "20,000", "30,000", "40,000", "", "", "", "", "", "", "", ""],
+        ["", "", "2,587,500", "2,975,000", "(2)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "", "2,300,000", "2,645,000", "(1)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""]
+      ]
+    }
+  ],
+  "text_blocks": []
+}
+```
+
+=== Page 25 ===
+{
+  "page_type": "table",
+  "continued_from_previous_page": true,
+  "tables": [
+    {
+      "title": null,
+      "headers": [],
+      "rows": [
+        ["", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "",
+
+--- RETRY ---
+
+```json
+{
+  "page_type": "table",
+  "continued_from_previous_page": true,
+  "tables": [
+    {
+      "title": "ZAMBIA SEED COMPANY LIMITED REVISED CONDITIONS OF SERVICE FOR UNIONISED EMPLOYEES EFFECTIVE 1ST APRIL 2009",
+      "headers": [
+        "GRADE",
+        "JOB TITLE",
+        "SALARIES",
+        "",
+        "MEDICAL",
+        "UPSET ALLOWANCE",
+        "EDUCATION ALLOWANCE",
+        "LOCAL SUBSISTENCE",
+        "FOREIGN SUBSISTENCE (USD$)",
+        "SPONSORED RATE",
+        "LOCAL"
+      ],
+      "rows": [
+        ["", "", "CURRENT", "NEW", "", "", "", "", "", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW", "CURRENT", "NEW"],
+        ["", "", "K", "NOTCH", "CURRENT", "NEW", "CURRENT", "NEW", "RURAL", "URBAN", "RURAL", "URBAN", "GRP A", "GRP B", "GRP A", "GRP B", "GRP A", "GRP B", "CURRENT", "NEW"],
+        ["", "NOTCH-GAP", "103.500", "119.000", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["ZUS 9", "Account Clerk", "1,748.000", "2,010.000", "(8)", "Company", "UTH Scheme", "100%", "100%", "K30.000", "K75.000", "50.000", "70.000", "100.000", "140.000", "100", "100", "75", "200", "50%", "50%"],
+        ["", "Truck Driver", "1,644.500", "1,891.000", "(7)", "Clinic", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "Cashier/Clerk", "1,541.000", "1,772.000", "(6)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "Bulk Forman", "1,437.500", "1,653.000", "(5)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "", "1,334.000", "1,534.000", "(4)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "", "1,230.500", "1,415.000", "(3)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "", "1,127.000", "1,296.000", "(2)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "", "1,023.500", "1,177.000", "(1)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "NOTCH-GAP", "103.500", "119.000", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["ZUS 10", "Sales Exe/Clerk", "1,541.000", "1,766.000", "(8)", "Company", "UTH Scheme", "100%", "100%", "K30.000", "K75.000", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "", ""],
+        ["", "Receptionist", "1,449.000", "1,661.000", "(7)", "Clinic", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "Senior Security Guard", "1,357.000", "1,556.000", "(6)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "Stores Clerk", "1,265.000", "1,451.000", "(5)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "", "1,173.000", "1,346.000", "(4)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "", "1,081.000", "1,241.000", "(3)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "", "989.000", "1,136.000", "(2)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "", "897.000", "1,031.000", "(1)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "NOTCH-GAP", "92.000", "105.000", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["ZUS 11", "Security Guard", "1,368.500", "1,554.000", "(8)", "Company", "UTH Scheme", "100%", "100%", "K30.000", "K75.000", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "", ""],
+        ["", "Office Overlay", "1,276.500", "1,437.000", "(7)", "Clinic", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "Laboratory Assistant", "1,184.500", "1,340.000", "(6)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "", "1,092.500", "1,243.000", "(5)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "", "1,000.500", "1,146.000", "(4)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "", "908.500", "1,049.000", "(3)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "", "816.500", "952.000", "(2)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "", "724.500", "855.000", "(1)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "NOTCH-GAP", "92.000", "97.000", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["ZUS 12", "General Worker", "1,178.750", "1,307.000", "(8)", "Company", "UTH Scheme", "100%", "100%", "K30.000", "K75.000", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "Per Night", "", ""],
+        ["", "", "1,082.500", "1,221.000", "(7)", "Clinic", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "", "1,006.250", "1,135.000", "(6)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "", "920.000", "1,049.000", "(5)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "", "833.750", "963.000", "(4)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "", "747.500", "877.000", "(3)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "", "661.250", "791.000", "(2)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""],
+        ["", "", "575.000", "705.000", "(1)", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""]
+      ]
+    }
+  ],
+  "text_blocks": []
+}
+```
+
+=== Page 26 ===
+{
+  "page_type": "text",
+  "continued_from_previous_page": false,
+  "tables": [],
+  "text_blocks": [
+    "For and on behalf of ZAMBIA SEED COMPANY LIMITED.",
+    "BEN ZULU MANAGING DIRECTOR √12/06/09",
+    "NAME DESIGNATION SIGNATURE/DATE",
+    "MIKE BUUMBA FINANCE & ADMIN MGR 12/06/09",
+    "NAME DESIGNATION SIGNATURE/DATE",
+    "BLANCO CHIBEKA PERSONNEL & ADMIN OFF. 12/06/09",
+    "NAME DESIGNATION SIGNATURE/DATE",
+    "For and on behalf of NATIONAL UNION OF COMMERCIAL AND INDUSTRIAL WORKERS.",
+    "JOHN BWALYA GENERAL SECRETARY",
+    "NAME DESIGNATION SIGNATURE/DATE",
+    "MABLE KALOTO DIRECTOR OF ORGANISATION AND ADMINISTRATION",
+    "NAME DESIGNATION SIGNATURE/DATE",
+    "ARTHUR SIMWINGA REGIONAL ORGANISING SECRETARY",
+    "NAME DESIGNATION SIGNATURE/DATE",
+    "ELIZABETH DAKA BRANCH CHAIRPERSON",
+    "NAME DESIGNATION SIGNATURE/DATE"
+  ]
+}

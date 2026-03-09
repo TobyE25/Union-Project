@@ -1,0 +1,362 @@
+=== Page 1 ===
+{
+  "page_type": "mixed",
+  "continued_from_previous_page": false,
+  "tables": [
+    {
+      "title": null,
+      "headers": [
+        "Company Name",
+        "CBA",
+        "Status of Committee",
+        "Total Membership",
+        "Male, Total No. and Age Groups",
+        "Female Total No. and Age Groups"
+      ],
+      "rows": [
+        [
+          "Shoprite Checkers",
+          "Active",
+          "Active",
+          "2020 (2530) 2021 (2480) 2022 (2300) 2023 (2800) 2024 (3500)",
+          "Total No. 1125 Age groups 20 - 35 (40%) 36 - 55 (35%) 56 - 65 (25%)",
+          "Total No 1405 Age groups 20 - 35 (70%) 36 - 55 (25%) 56 - 65 (5%)"
+        ],
+        [
+          "Hungry Lion (Z)",
+          "Active",
+          "Active",
+          "2020 (611) 2021 (580) 2022 (540) 2023 (725) 2024 (880)",
+          "Total No.405 Age groups 20 - 35 (65%) 36 - 55 (25%) 56 - 65 (10%)",
+          "Total No 475 Age groups 20 - 35 (68%) 36 - 55 (22%) 56 - 65 (10%)"
+        ],
+        [
+          "Pep Stores (Z)",
+          "Active",
+          "Active",
+          "2020 (297) 2021 (250) 2022 (200) 2023 (300) 2024(500)",
+          "Total No. 350 Age groups 20 - 35 (55%) 36 - 55 (35%) 56 - 65 (15%)",
+          "Total No.150 Age groups 20 - 35 (72%) 36 - 55 (20%) 56 - 65 (18%)"
+        ],
+        [
+          "Pick 'n' Pay(Z) Limited",
+          "Active",
+          "Active",
+          "2020 (1700) 2021 (1500) 2022 (1850) 2023 (2050) 2024(1000)",
+          "Total No. 850 Age groups 20 - 35 (45%) 36 - 55 (30%) 56 - 65 (25%)",
+          "Total No. 1200 Age groups 20 - 35 (64%) 36 - 55 (26%) 56 - 65 (10%)"
+        ],
+        [
+          "Ok. Furnitures",
+          "Active",
+          "Active",
+          "2020 (350) 2021 (225) 2022 (300) 2023 (550) 2024(650)",
+          "Total No. 400 Age groups 20 - 35 (40%) 36 - 55 (35%) 56 - 65 (25%)",
+          "Total No.250 Age groups 20 - 35 (70%) 36 - 55 (25%) 56 - 65 (5%)"
+        ]
+      ]
+    }
+  ],
+  "text_blocks": [
+    "2.MEMBERSHIP DATA",
+    "The Membership data below covers the period between 2020 -- 2024, this information will cover the performance of membership recruitment, stating the following Male, Female, age groups, status of branch leadership and active and inactive CBAs. This will seek to explain the strength and weaknesses, in achieving an effective membership service delivery.",
+    "1 | Page"
+  ]
+}
+
+=== Page 2 ===
+{
+  "page_type": "table",
+  "continued_from_previous_page": false,
+  "tables": [
+    {
+      "title": null,
+      "headers": ["", "", "", "2020 2021 2022 2023 2024", "Total No.750 Age groups", "Total No. 854 Age groups"],
+      "rows": [
+        ["Choppies Superstores", "Active", "Active", "(304) (280) (300) (700) (1104)", "20 - 35 (58%) 36 - 55 (42%) 56 - 65 (0%)", "20 - 35 (50%) 36 - 55 (50%) 56 - 65 (0%)"],
+        ["Builders Ware House", "Active", "Active", "(180) (150) (165) (171) (380)", "Total No. 240 Age groups 20 - 35 (40%) 36 - 55 (35%) 56 - 65 (25%)", "Total No 140 Age groups 20 - 35 (40%) 36 - 55 (35%) 56 - 65 (25%)"],
+        ["Funicity", "Active", "Active", "(145) (81) (181) (190) (230)", "Total No.80 Age groups 20 - 35 (60%) 36 - 55 (40%) 56 - 65 (0%)", "Total No. 150 Age groups 20 - 35 (60%) 36 - 55 (38%) 56 - 65 (2%)"],
+        ["SI Limbada", "Active", "Active", "(30) (20) (25) (28) (32)", "Total No.15 Age groups 20 - 35 (40%) 36 - 55 (25%) 56 - 65 (35%)", "Total No. 17 Age groups 20 - 35 (30%) 36 - 55 (21%) 56 - 65 (49%)"],
+        ["The Cold Chain", "Active", "Active", "(80) (67) (78) (82) (84)", "Total No. 35 Age groups 20 - 35 (50%) 36 - 55 (50%) 56 - 65 (0%)", "Total No.49 Age groups 20 - 35 (75%) 36 - 55 (25%) 56 - 65 (0%)"],
+        ["Game Stores", "Active", "Active", "(200) (150) (170) (184) (250)", "Total No.100 Age groups 20 - 35 (55%) 36 - 55 (30%) 56 - 65 (15%)", "Total No. 150 Age groups 20 - 35 (61%) 36 - 55 (35%) 56 - 65 (4%)"],
+        ["Melisa Super", "Active", "Active", "(180) (120) (126) (130) (185)", "Total No. 85 Age groups 20 - 35 (45%) 36 - 55 (28%) 56 - 65 (27%)", "Total No. 100 Age groups 20 - 35 (57%) 36 - 55 (30%) 56 - 65 (13%)"]
+      ]
+    }
+  ],
+  "text_blocks": [
+    "2 Page"
+  ]
+}
+
+=== Page 3 ===
+{
+  "page_type": "table",
+  "continued_from_previous_page": false,
+  "tables": [
+    {
+      "title": null,
+      "headers": ["Cheers", "Active", "Active", "", "", ""],
+      "rows": [
+        ["", "", "", "2022 (50)", "Total No.24", "Total No. 33"],
+        ["", "", "", "2023 (40)", "Age groups", "Age groups"],
+        ["", "", "", "2024 (57)", "20 - 35 (65%)", "20 - 35 (66%)"],
+        ["", "", "", "", "36 - 55 (35%)", "36 - 55 (34%)"],
+        ["", "", "", "", "56 - 65 (0%)", "56 - 65 (0%)"],
+        ["Mr. Price", "Active", "Active", "2021 (20)", "Total No.13", "Total No. 18"],
+        ["", "", "", "2022 (21)", "Age groups", "Age groups"],
+        ["", "", "", "2023 (25)", "20 - 35 (65%)", "20 - 35 (70%)"],
+        ["", "", "", "2024 (31)", "36 - 55 (35%)", "36 - 55 (33%)"],
+        ["", "", "", "", "56 - 65 (0%)", "56 - 65 (0%)"],
+        ["City Clothing", "Active", "Active", "2020 (34)", "Total No.17", "Total No. 20"],
+        ["", "", "", "2021 (29)", "Age groups", "Age groups"],
+        ["", "", "", "2022 (22)", "20 - 35 (30%)", "20 - 35 (30%)"],
+        ["", "", "", "2023 (35)", "36 - 55 (35%)", "36 - 55 (35%)"],
+        ["", "", "", "2024 (37)", "56 - 65 (35%)", "56 - 65 (35%)"],
+        ["Capital Fisheries", "Active", "Active", "2020 (97)", "Total No. 85", "Total No.50"],
+        ["", "", "", "2021 (80)", "Age groups", "Age groups"],
+        ["", "", "", "2022 (60)", "20 - 35 (40%)", "20 - 35 (40%)"],
+        ["", "", "", "2023 (85)", "36 - 55 (35%)", "36 - 55 (35%)"],
+        ["", "", "", "2024(135)", "56 - 65 (25%)", "56 - 65 (25%)"],
+        ["Zambian Breweries Plc", "Active", "Active", "2020 (500)", "Total No. 350", "Total No. 250"],
+        ["", "", "", "2021 (450)", "Age groups", "Age groups"],
+        ["", "", "", "2022 (430)", "20 - 35 (25%)", "20 - 35 (25%)"],
+        ["", "", "", "2023 (555)", "36 - 55 (55%)", "36 - 55 (60%)"],
+        ["", "", "", "2024 (600)", "56 - 65 (20%)", "56 - 65 (15%)"],
+        ["National Breweries", "Active", "Active", "2020 (385)", "Total No.489", "Total No. 200"],
+        ["", "", "", "2021 (300)", "Age groups", "Age groups"],
+        ["", "", "", "2022 (270)", "20 - 35 (40%)", "20 - 35 (40%)"],
+        ["", "", "", "2023 (362)", "36 - 55 (45%)", "36 - 55 (55%)"],
+        ["", "", "", "2024 (689)", "56 - 65 (15%)", "56 - 65 (5%)"],
+        ["Coca Cola Beverages", "Active", "Active", "2023 (80)", "Total No. 65", "Total No.50"],
+        ["", "", "", "2024 (115)", "Age groups", "Age groups"],
+        ["", "", "", "", "20 - 35 (60%)", "20 - 35 (60%)"],
+        ["", "", "", "", "36 - 55 (35%)", "36 - 55 (35%)"],
+        ["", "", "", "", "56 - 65 (5%)", "56 - 65 (5%)"]
+      ]
+    }
+  ],
+  "text_blocks": [
+    "3 | Page"
+  ]
+}
+
+=== Page 4 ===
+{
+  "page_type": "table",
+  "continued_from_previous_page": false,
+  "tables": [
+    {
+      "title": null,
+      "headers": ["BAT", "", "", "2020 (80)", "2021 (65)", "2022 (60)", "2023 (115)", "2024 (125)", "Total No.80", "Age groups", "Total No.45", "Age groups"],
+      "rows": [
+        ["Lous Dreyfus Company", "Active", "Active", "2020 (75)", "2021 (60)", "2022 (55)", "2023 (110)", "2024 (120)", "Total No. 80", "20 - 35 (55%) 36 - 55 (40%) 56 - 65 (5%)", "Total No.40", "20 - 35 (60) 36 - 55 (40%) 56 - 65 (0%)"],
+        ["Manal Investements", "Active", "Active", "2020 (45)", "2021 (35)", "2022 (38)", "2023 (47)", "2024 (51)", "Total No.51", "20 - 35 (55%) 36 - 55 (45%) 56 - 65 (0%)", "Total No.0", "20 - 35 (0%) 36 - 55 (0%) 56 - 65 (0%)"],
+        ["Tiger Feeds", "Active", "Active", "2020 (75)", "2021 (70)", "2022 (55)", "2023 (70)", "2024 (122)", "Total No.122", "20 - 35 (55%) 36 - 55 (45%) 56 - 65 (0%)", "Total No.0", "20 - 35 (0%) 36 - 55 (0%) 56 - 65 (0%)"],
+        ["Polythene Products", "Active", "Active", "2020 (255)", "2021 (233)", "2022 (190)", "2023 (255)", "2024 (287)", "Total No.287", "20 - 35 (40%) 36 - 55 (35%) 56 - 65 (25%)", "Total No.0", "20 - 35 (0%) 36 - 55 (0%) 56 - 65 (0%)"],
+        ["Lamasat International", "Active", "Active", "2020 (390)", "2021 (370)", "2022 (165)", "2023 (395)", "2024 (420)", "Total No.400", "20 - 35 (60%) 36 - 55 (35%) 56 - 65 (5%)", "Total No.20", "20 - 35 (75%) 36 - 55 (25%) 56 - 65 (0%)"],
+        ["Habib Industries", "Active", "Active", "2020 (35)", "2021 (30)", "2022 (21)", "2023 (39)", "2024 (42)", "Total No.42", "20 - 35 (55%) 36 - 55 (45%) 56 - 65 (0%)", "Total No.0", "20 - 35 (0%) 36 - 55 (0%) 56 - 65 (0%)"]
+      ]
+    }
+  ],
+  "text_blocks": [
+    "6 | Page"
+  ]
+}
+
+=== Page 5 ===
+{
+  "page_type": "table",
+  "continued_from_previous_page": false,
+  "tables": [
+    {
+      "title": null,
+      "headers": ["", "", "", "2020", "2021", "2022", "2023", "2024", "Total No.", "Age groups", "Total No.", "Age groups"],
+      "rows": [
+        ["Kings Chemicals Ltd", "Active", "Active", "35", "30", "26", "38", "40", "40", "20 - 35 (45%)\n36 - 55 (55%)\n56 - 65 (0%)", "0", "20 - 35 (0%)\n36 - 55 (0%)\n56 - 65 (0%)"],
+        ["Zamcapitol", "Active", "Active", "60", "55", "35", "65", "70", "50", "20 - 35 (45%)\n36 - 55 (50%)\n56 - 65 (5%)", "20", "20 - 35 (45%)\n36 - 55 (55%)\n56 - 65 (0%)"],
+        ["Aqua Aller", "Active", "", "180", "120", "155", "175", "189", "189", "20 - 35 (40%)\n36 - 55 (35%)\n56 - 65 (25%)", "0", "20 - 35 (0%)\n36 - 55 (0%)\n56 - 65 (0%)"],
+        ["Sikale wood", "Active", "Active", "", "", "170", "", "188", "110", "20 - 35 (70%)\n36 - 55 (30%)\n56 - 65 (0%)", "78", "20 - 35 (75%)\n36 - 55 (25%)\n56 - 65 (0%)"],
+        ["ACSZ", "Active", "Active", "74", "61", "52", "80", "101", "72", "20 - 35 (60%)\n36 - 55 (40%)\n56 - 65 (0%)", "29", "20 - 35 (80%)\n36 - 55 (20%)\n56 - 65 (0%)"],
+        ["African power Coal Mine", "Active", "Active", "140", "78", "60", "168", "313", "313", "20 - 35 (40%)\n36 - 55 (35%)\n56 - 65 (25%)", "0", "20 - 35 (0%)\n36 - 55 (0%)\n56 - 65 (0%)"],
+        ["Uniturtle Industries", "Active", "Active", "245", "180", "171", "280", "311", "206", "20 - 35 (50%)\n36 - 55 (38%)\n56 - 65 (12%)", "105", "20 - 35 (45%)\n36 - 55 (55%)\n56 - 65 (0%)"]
+      ]
+    }
+  ],
+  "text_blocks": [
+    "7 | Page"
+  ]
+}
+
+=== Page 6 ===
+{
+  "page_type": "table",
+  "continued_from_previous_page": false,
+  "tables": [
+    {
+      "title": null,
+      "headers": ["Polymer Containers", "Active", "Active", "", "Total No.125", "Total No.0"],
+      "rows": [
+        ["", "", "", "2020(82)\n2021(78)\n2022(69)\n2023(109)\n2024(125)", "Age groups\n20-35(65%)\n36-55(35%)\n56-65(0%)", "Age groups\n20-35(0%)\n36-55(0%)\n56-65(0%)"],
+        ["Adla Industries Ltd", "Active", "Active", "2022(98)\n2023(100)\n2024(180)", "Total No.(179)\nAge groups\n20-3570%\n36-55(25%)\n56-65(5%)", "Total No.1\nAge groups\n20-35(0%)\n36-55(0%)\n56-65(0%)"],
+        ["Good Time Steel", "Active", "Active", "2020(600)\n2021(548)\n2022(480)\n2023(680)\n2024(1066)", "Total No.866\nAge groups\n20-35(55%)\n36-55(30%)\n56-65(15%)", "Total No.0\nAge groups\n20-35(0%)\n36-55(0%)\n56-65(0%)"],
+        ["SARO Agro Industrial", "Active", "Active", "2020(90)\n2021(78)\n2022(72)\n2023(95)\n2024(123)", "Total No.123\nAge groups\n20-35(60%)\n36-55(40%)\n56-65(0%)", "Total No.0\nAge groups\n20-35(0%)\n36-55(0%)\n56-65(0%)"],
+        ["African Milling", "Active", "Active", "2020(50)\n2021(43)\n2022(67)\n2023(77)\n2024(85)", "Total No.75\nAge groups\n20-35(60%)\n36-55(35%)\n56-65(5%)", "Total No.10\nAge groups\n20-35(40%)\n36-55(35%)\n56-65(25%)"],
+        ["National Milling", "Active", "Active", "2020(240)\n2021(200)\n2022(193)\n2023(393)\n2024(529)", "Total No.488\nAge groups\n20-35(40%)\n36-55(35%)\n56-65(25%)", "Total No.41\nAge groups\n20-35(40%)\n36-55(35%)\n56-65(25%)"],
+        ["Superior Milling", "Active", "Active", "2020(89)\n2021(70)\n2022(61)\n2023(109)\n2024(229)", "Total No.\nAge groups\n20-35(60%)\n36-55(15%)\n56-65(25%)", "Total No\nAge groups\n20-35(55%)\n36-55(25%)\n56-65(20%)"]
+      ]
+    }
+  ],
+  "text_blocks": [
+    "8|Page"
+  ]
+}
+
+=== Page 7 ===
+{
+  "page_type": "table",
+  "continued_from_previous_page": false,
+  "tables": [
+    {
+      "title": null,
+      "headers": ["", "", "", "2020", "2021", "2022", "2023", "2024", "Total No.", "Age groups", "Total No.", "Age groups"],
+      "rows": [
+        ["Ghiradi Milling", "Active", "Active", "(25)", "(20)", "(15)", "(45)", "(58)", "58", "20 - 35 (35%)\n36 - 55 (40%)\n56 - 65 (25%)", "0", "20 - 35 (0%)\n36 - 55 (0%)\n56 - 65 (0%)"],
+        ["FVG Milling", "Active", "Active", "(38)", "(30)", "(29)", "(49)", "(52)", "52", "20 - 35 (56%)\n36 - 55 (30%)\n56 - 65 (14%)", "", "20 - 35 (0%)\n36 - 55 (0%)\n56 - 65 (0%)"],
+        ["Choma Milling", "Active", "Active", "(45)", "(20)", "(15)", "", "(38)", "Total No.", "20 - 35 (40%)\n36 - 55 (35%)\n56 - 65 (25%)", "Total No.", "20 - 35 (40%)\n36 - 55 (35%)\n56 - 65 (25%)"],
+        ["Mr Clean", "Active", "Active", "", "", "", "(273)", "(380)", "(220)", "20 - 35 (40%)\n36 - 55 (35%)\n56 - 65 (25%)", "(160)", "20 - 35 (40%)\n36 - 55 (35%)\n56 - 65 (25%)"],
+        ["Zamseed Company", "Active", "Active", "(160)", "(155)", "(105)", "(175)", "(280)", "180", "20 - 35 (40%)\n36 - 55 (45%)\n56 - 65 (5%)", "80", "20 - 35 (55%)\n36 - 55 (35%)\n56 - 65 (10%)"],
+        ["Clean Fast", "Active", "Active", "(88)", "(76)", "(55)", "(90)", "(100)", "100", "20 - 35 (55%)\n36 - 55 (45%)\n56 - 65 (0%)", "0", "20 - 35 (0%)\n36 - 55 (0%)\n56 - 65 (0%)"],
+        ["ZEPH", "Active", "Active", "(50)", "(45)", "(30)", "(58)", "(60)", "40", "20 - 35 (35%)\n36 - 55 (55%)\n56 - 65 (10%)", "20", "20 - 35 (40%)\n36 - 55 (55%)\n56 - 65 (5%)"]
+      ]
+    }
+  ],
+  "text_blocks": [
+    "9 | Page"
+  ]
+}
+
+=== Page 8 ===
+{
+  "page_type": "table",
+  "continued_from_previous_page": false,
+  "tables": [
+    {
+      "title": null,
+      "headers": ["Company Name", "CBA", "Status of Committee", "Total Membership", "Male, Total No. and Age Groups", "Female Total No. and Age Groups"],
+      "rows": [
+        ["Ndola", "", "", "24416", "", ""],
+        ["Amalgamated Dress", "Active", "Active", "2020 (50) 2021 (48) 2022 (46) 2023 (67) 2024 (70)", "Total No. 46 Age groups 20 - 35 (15%) 36 - 55 (35%) 56 - 65 (50%)", "Total No. 29 Age groups 20 - 35 (10%) 36 - 55 (45%) 56 - 65 (45%)"],
+        ["Gloria Knittings", "Active", "Active", "2020 (38) 2021 (30) 2022 (29) 2023 (35) 2024 (47)", "Total No. 22 Age groups 20 - 35 (21%) 36 - 55 (42%) 56 - 65 (37%)", "Total No. 25 Age groups 20 - 35 (26%) 36 - 55 (38%) 56 - 65 (36%)"],
+        ["Gourrock Ropes", "Active", "Active", "2020 (70) 2021 (59) 2022 (50) 2023 (94) 2024 (120)", "Total No. 118 Age groups 20 - 35 (38%) 36 - 55 (35%) 56 - 65 (27%)", "Total No. 2 Age groups 20 - 35 (36%) 36 - 55 (34%) 56 - 65 (30%)"],
+        ["Ndola General Dealers", "Active", "Active", "2020 (10) 2021 (9) 2022 (9) 2023 (10) 2024 (12)", "Total No. 12 Age groups 20 - 35 (15%) 36 - 55 (50%) 56 - 65 (35%)", "Total No. 0 Age groups 20 - 35 (0%) 36 - 55 (0%) 56 - 65 (0%)"],
+        ["Chimanga Changa", "Active", "Active", "2020 (78) 2021 (61) 2022 (54) 2023 (86) 2024 (124)", "Total No. 121 Age groups 20 - 35 (64%) 36 - 55 (30%) 56 - 65 (6%)", "Total No. 3 Age groups 20 - 35 (%) 36 - 55 (100%) 56 - 65 (%)"],
+        ["Machcon Foods", "Active", "Active", "2020 (18) 2021 (14) 2022 (14)", "Total No. 21 Age groups 20 - 35 (67%)", "Total No. 0 Age groups 20 - 35 (0%)"]
+      ]
+    }
+  ],
+  "text_blocks": []
+}
+
+=== Page 9 ===
+{
+  "page_type": "table",
+  "continued_from_previous_page": false,
+  "tables": [
+    {
+      "title": null,
+      "headers": ["", "", "", "2023 (19)", "2024 (21)", "36 - 55 (33%)", "56 - 65 (0%)", "36 - 55 (0%)", "56 - 65 (0%)"],
+      "rows": [
+        ["Merco (1971) Ltd", "Active", "Active", "2020 (17)", "2021 (13)", "Total No. 23", "Age groups", "Total No.0", "Age groups"],
+        ["", "", "", "2022 (11)", "2023 (18)", "20 - 35 (56%)", "36 - 55 (44%)", "20 - 35 (0%)", "36 - 55 (0%)"],
+        ["", "", "", "2024 (23)", "", "56 - 65 0(%)", "", "56 - 65 (0%)", ""],
+        ["Vitfro", "Active", "Active", "2020 (19)", "2021 (16)", "Total No.25", "Age groups", "Total No.0", "Age groups"],
+        ["", "", "", "2022 (15)", "2023 (22)", "20 - 35 (60%)", "36 - 55 (40%)", "20 - 35 (0%)", "36 - 55 (0%)"],
+        ["", "", "", "2024 (25)", "", "56 - 65 (0%)", "", "56 - 65 (0%)", ""],
+        ["Menco Clothing", "Active", "Active", "2020 (25)", "2021 (21)", "Total! No.22", "Age groups", "Total No. 17", "Age groups"],
+        ["", "", "", "2022 (18)", "2023 (30)", "20 - 35 (15%)", "36 - 55 (38%)", "20 - 35 (13%)", "36 - 55 (40%)"],
+        ["", "", "", "2024 (39)", "", "56 - 65 (47%)", "", "56 - 65 (47%)", ""],
+        ["Invesco", "Active", "Active", "2020 (16)", "2021 (16)", "Total No. 27", "Age groups", "Total No.0", "Age groups"],
+        ["", "", "", "2022 (15)", "2023 (20)", "20 - 35 (50%)", "36 - 55 (10%)", "20 - 35 (0%)", "36 - 55 (0%)"],
+        ["", "", "", "2024 (27)", "", "56 - 65 (40%)", "", "56 - 65 (0%)", ""],
+        ["Unit Distributions", "Active", "Active", "2020 (2)", "2021 (2)", "Total No. 3", "Age groups", "Total No.0", "Age groups"],
+        ["", "", "", "2022 (1)", "2023 (2)", "20 - 35 (%)", "36 - 55", "20 - 35 (0%)", "36 - 55 (0%)"],
+        ["", "", "", "2024 (3)", "", "(100%)", "56 - 65 (%)", "56 - 65 (0%)", ""],
+        ["Unit Garments", "Active", "Active", "2020 (40)", "2021 (37)", "Total No. 15", "Age groups", "Total No.33", "Age groups"],
+        ["", "", "", "2022 (35)", "2023 (44)", "20 - 35 (62%)", "36 - 55 (12%)", "20 - 35 (66%)", "36 - 55 (24%)"],
+        ["", "", "", "2024 (48)", "", "56 - 65 (26%)", "", "56 - 65 (10%)", ""]
+      ]
+    }
+  ],
+  "text_blocks": [
+    "11 | Page"
+  ]
+}
+
+=== Page 10 ===
+{
+  "page_type": "table",
+  "continued_from_previous_page": false,
+  "tables": [
+    {
+      "title": null,
+      "headers": ["Unit Packages", "Active", "Active", "2020 (49)\n2021 (45)\n2022 (40)\n2023 (51)\n2024 (56)", "Total No.44\nAge groups\n20 - 35 (70%)\n36 - 55 (20%)\n56 - 65 (10%)", "Total No.12\nAge groups\n20 - 35 (58%)\n36 - 55 (30%)\n56 - 65 (12%)"],
+      "rows": [
+        ["Zambezi Paper Mills", "Active", "Active", "2020 (90)\n2021 (85)\n2022 (80)\n2023 (100)\n2024 (107)", "Total No.107\nAge groups\n20 - 35 (40%)\n36 - 55 (50%)\n56 - 65 (10%)", "Total No.0\nAge groups\n20 - 35 (0%)\n36 - 55 (0%)\n56 - 65 (0%)"],
+        ["Global Industries", "Active", "Active", "2020 (70)\n2021 (58)\n2022 (50)\n2023 (86)\n2024 (96)", "Total No.93\nAge groups\n20 - 35 (69%)\n36 - 55 (29%)\n56 - 65 (2%)", "Total No.3\nAge groups\n20 - 35 (35%)\n36 - 55 (100%)\n56 - 65 (%)"],
+        ["SGC Investments", "Active", "Active", "2020 (48)\n2021 (45)\n2022 (40)\n2023 (48)\n2024 (53)", "Total No.31\nAge groups\n20 - 35 (80%)\n36 - 55 (15%)\n56 - 65 (5%)", "Total No.22\nAge groups\n20 - 35 (85%)\n36 - 55 (15%)\n56 - 65 (0%)"],
+        ["Gourocks Plastics", "Active", "Active", "2020 (100)\n2021 (95)\n2022 (90)\n2023 (120)\n2024 (128)", "Total No.128\nAge groups\n20 - 35 (65%)\n36 - 55 (25%)\n56 - 65 (10%)", "Total No.0\nAge groups\n20 - 35 (0%)\n36 - 55 (0%)\n56 - 65 (0%)"],
+        ["Antelope Milling", "Active", "Active", "2020 (190)\n2021 (182)\n2022 (170)\n2023 (201)\n2024 (211)", "Total No.196\nAge groups\n20 - 35 (50%)\n36 - 55 (45%)\n56 - 65 (5%)", "Total No.15\nAge groups\n20 - 35 (70%)\n36 - 55 (25%)\n56 - 65 (5%)"],
+        ["Naran Brothers", "Active", "Active", "2020 (20)\n2021 (17)\n2022 (17)\n2023 (25)\n2024 (28)", "Total No.16\nAge groups\n20 - 35 (0%)\n36 - 55 (70%)\n56 - 65 (30%)", "Total No.12\nAge groups\n20 - 35 (0%)\n36 - 55 (75%)\n56 - 65 (25%)"]
+      ]
+    }
+  ],
+  "text_blocks": [
+    "12 Page"
+  ]
+}
+
+=== Page 11 ===
+{
+  "page_type": "table",
+  "continued_from_previous_page": false,
+  "tables": [
+    {
+      "title": null,
+      "headers": ["Company Name", "CBA", "Status of Committee", "Total Membership", "Male, Total No. and Age Groups", "Female Total No. and Age Groups"],
+      "rows": [
+        ["Olympic Milling", "Active", "Active", "2020(98)2021(84)2022(70)2023(94)2024(126)", "Total No.124Age groups20-35(55%)36-55(35%)56-65(10%)", "Total No.2Age groups20-35(0%)36-55(100%)56-65(0%)"],
+        ["Champion Industries", "Active", "Active", "2020(70)2021(61)2022(55)2023(75)2024(88)", "Total No.55Age groups20-35(60%)36-55(35%)56-65(5%)", "Total No.33Age groups20-35(55%)36-55(35%)56-65(10%)"],
+        ["Chain Stores", "", "", "2480", "", ""],
+        ["Total Membership Ndola", "", "", "3929", "", ""],
+        ["Kitwe", "", "", "", "", ""],
+        ["AEL Limited", "Active", "Active", "2020(144)2021(128)2022(108)2023(198)2024(228)", "Total No.228Age groups20-35(60%)36-55(30%)56-65(10%)", "Total No.0Age groups20-35(0%)36-55(0%)56-65(0%)"],
+        ["Strong Park", "Active", "Active", "2020(305)2021(211)2022(192)2023(378)2024(494)", "Total No.488Age groups20-35(67%)36-55(27%)56-65(6%)", "Total No.6Age groups20-35(%)36-55(100%)56-65(%)"],
+        ["PSV Limited", "Active", "Active", "2020(10)2021(8)2022(8)2023(10)2024(12)", "Total No.12Age groups20-35(50%)36-55(50%)56-65(0%)", "Total No.0Age groups20-35(0%)36-55(0%)56-65(0%)"]
+      ]
+    }
+  ],
+  "text_blocks": []
+}
+
+=== Page 12 ===
+{
+  "page_type": "table",
+  "continued_from_previous_page": false,
+  "tables": [
+    {
+      "title": null,
+      "headers": ["", "", "", "", "2020", "2021", "2022", "2023", "2024", "Total No.", "Age groups", "Total No.", "Age groups"],
+      "rows": [
+        ["Acton Investments", "Active", "Active", "", "(95)", "(90)", "(80)", "(100)", "(114)", "114", "20 - 35 (45%)\n36 - 55 (35%)\n56 - 65 (20%)", "0", "20 - 35 (50%)\n36 - 55 (45%)\n56 - 65 (5%)"],
+        ["ALPHO Plastics", "Active", "Active", "", "(88)", "(85)", "(70)", "(90)", "(99)", "99", "20 - 35 (55%)\n36 - 55 (40%)\n56 - 65 (5%)", "0", "20 - 35 (0%)\n36 - 55 (5%)\n56 - 65 (0%)"],
+        ["Food Lovers", "Active", "Active", "", "(50)", "(45)", "(40)", "(55)", "(60)", "28", "20 - 35 (70%)\n36 - 55 (30%)\n56 - 65 (0%)", "32", "20 - 35 (75%)\n36 - 55 (25%)\n56 - 65 (0%)"],
+        ["Prince Bakery", "Active", "Active", "", "(35)", "(30)", "(19)", "(39)", "(43)", "43", "20 - 35 (70%)\n36 - 55 (25%)\n56 - 65 (5%)", "0", "20 - 35 (0%)\n36 - 55 (0%)\n56 - 65 (0%)"],
+        ["North wood", "Active", "Active", "", "(45)", "(40)", "(36)", "(52)", "(58)", "56", "20 - 35 (70%)\n36 - 55 (15%)\n56 - 65 (15%)", "2", "20 - 35 (75%)\n36 - 55 (23%)\n56 - 65 (2%)"],
+        ["CHAIN STORES KITWE", "", "", "", "", "", "2670", "", "", "", "", "", ""],
+        ["TOTAL MEMBERSHIP KITWE", "", "", "", "", "", "4066", "", "", "", "", "", ""],
+        ["UNION TOTAL MEMBERSHIP", "", "", "", "", "", "32411", "", "", "", "", "", ""]
+      ]
+    }
+  ],
+  "text_blocks": []
+}
