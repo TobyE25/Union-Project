@@ -89,6 +89,12 @@ except ImportError:
 
 NEBIUS_BASE_URL = "https://api.studio.nebius.ai/v1/"
 
+# Project layout — used to mirror source_data/ structure under ai_outputs/
+_SCRIPT_DIR   = pathlib.Path(__file__).parent.resolve()
+_PROJECT_ROOT = _SCRIPT_DIR.parent
+_SOURCE_ROOT  = _PROJECT_ROOT / "source_data"
+_AI_OUT_ROOT  = _PROJECT_ROOT / "ai_outputs"
+
 # Best vision model on Nebius AI for document understanding.
 # Alternatives (also vision-capable, cheaper but less accurate):
 #   "google/gemma-3-27b-it"         ($0.10/1M in)
@@ -149,6 +155,15 @@ at the top — i.e. it begins directly with data rows that continue from the pre
 11. There may be total lines at the bottom of the table (e.g DEDUCTION TOTAL or COMPANY TOTALS), usally total lines are in bold text, could you try to put this in at the bottom of the table as a special line. \
 12. Use your best judgment to get the right info out of the page, but always return valid JSON in the specified structure. \
 Set to false if this page starts a new table with its own header row.
+13. MULTI-LINE CELLS: Some cells visually span multiple printed lines within the same row — \
+for example a "Male" or "Female" column cell that contains a total number on one line followed \
+by "Age groups" and percentage breakdowns on subsequent lines \
+(e.g. "Total No. 1125\\nAge groups\\n20 - 35 (40%)\\n36 - 55 (35%)\\n56 - 65 (25%)"). \
+Combine ALL lines that belong to the same cell into a SINGLE string value, \
+using "\\n" as a separator between sub-lines. \
+Do NOT create a new table row for each printed sub-line — the entire multi-line content \
+is ONE cell value in ONE row. The row boundary is defined by the leftmost column (e.g. company name) \
+changing to a new entry, not by a new printed line appearing.
 """
 
 # Retry prompt used when the first attempt fails to return valid JSON
@@ -191,7 +206,7 @@ and set "continued_from_previous_page": false.
 # Step 1 — PDF → list of PIL Images
 # =============================================================================
 
-def pdf_to_images(pdf_path, dpi=150):
+def pdf_to_images(pdf_path, dpi=300):
     """
     Render each page of pdf_path as a PIL Image.
     150 DPI is a good balance of quality vs. API token cost for vision models.
@@ -572,11 +587,17 @@ def save_combined_docx(page_data_list, out_path):
 def process_pdf(pdf_path, client, model, dpi=150, workers=1, out_dir=None):
     pdf_path = pathlib.Path(pdf_path).resolve()
     stem     = pdf_path.stem
-    # Default: create output folder next to the source PDF
-    if out_dir is None:
-        out_dir = pdf_path.parent / f"{stem}_ai_processed"
-    else:
+    if out_dir is not None:
         out_dir = pathlib.Path(out_dir) / f"{stem}_ai_processed"
+    else:
+        # Mirror source_data/ structure under ai_outputs/ at project root.
+        # e.g.  source_data/Tables/foo.PDF  →  ai_outputs/Tables/foo_ai_processed/
+        # Falls back to next to the PDF if it isn't under source_data/.
+        try:
+            rel     = pdf_path.relative_to(_SOURCE_ROOT)
+            out_dir = _AI_OUT_ROOT / rel.parent / f"{stem}_ai_processed"
+        except ValueError:
+            out_dir = pdf_path.parent / f"{stem}_ai_processed"
     out_dir.mkdir(parents=True, exist_ok=True)
 
     print(f"\n{'='*60}")
@@ -678,9 +699,6 @@ def process_pdf(pdf_path, client, model, dpi=150, workers=1, out_dir=None):
 # =============================================================================
 
 def main():
-    _script_dir  = pathlib.Path(__file__).parent
-    _source_dir  = (_script_dir / "../source_data").resolve()
-
     ap = argparse.ArgumentParser(
         description="GenAI PDF pipeline using Nebius AI vision models"
     )
@@ -723,13 +741,13 @@ def main():
     # Auto-discover all PDFs under source_data/ if none specified
     if not args.pdfs:
         args.pdfs = sorted(
-            p for p in _source_dir.rglob("*")
+            p for p in _SOURCE_ROOT.rglob("*")
             if p.suffix.upper() == ".PDF" and p.is_file()
         )
         if args.pdfs:
-            print(f"No PDFs specified — found {len(args.pdfs)} in {_source_dir}:")
+            print(f"No PDFs specified — found {len(args.pdfs)} in {_SOURCE_ROOT}:")
             for p in args.pdfs:
-                print(f"  {p.relative_to(_source_dir)}")
+                print(f"  {p.relative_to(_SOURCE_ROOT)}")
         else:
             print(f"No PDFs found under {_source_dir} — nothing to do.")
             sys.exit(0)
