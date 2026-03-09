@@ -16,3 +16,7 @@ Both pipelines aim to extract text and tables from PDF documents and convert the
 - Sample source data (contracts, tables)
 - OCR output examples
 - Documentation and conventions
+
+## Output File Naming Conventions
+- All AI-only outputs should have the suffix `_ai_only`
+- All hybrid outputs should have the suffix `_hybrid`
