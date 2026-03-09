@@ -749,7 +749,7 @@ def main():
             for p in args.pdfs:
                 print(f"  {p.relative_to(_SOURCE_ROOT)}")
         else:
-            print(f"No PDFs found under {_source_dir} — nothing to do.")
+            print(f"No PDFs found under {_SOURCE_ROOT} — nothing to do.")
             sys.exit(0)
 
     # ── resolve API key ───────────────────────────────────────────────────────
